@@ -21,6 +21,6 @@ Ce domaine présente des bases solides pour écrire, exposer et maintenir du cod
 
 - [Bases de données : SQL essentiels](../bases-de-donnees/sql-essentiels.md)
 - [Git : commandes essentielles](../git/commandes-essentielles.md)
-- [Outils : IDE et éditeurs](../outils/ide-editeurs.md)
+- [Outils : applications desktop](../outils/applications-desktop.md)
 
 [← Retour à l'accueil](../Readme.md)

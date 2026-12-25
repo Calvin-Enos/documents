@@ -16,7 +16,7 @@ La documentation couvre notamment :
 * 🔐 **[Cybersécurité](cybersecurite/README.md)** — sécurité des systèmes, réseaux, authentification, bonnes pratiques et outils
 * 🌐 **[Réseaux](reseaux/README.md)** — protocoles, configuration, DNS, HTTP, TCP/IP et outils réseau
 * 🐳 **[DevOps & Infrastructure](devops/README.md)** — Docker, CI/CD, automatisation, conteneurs et infrastructure as code
-* 🛠️ **[Outils & Logiciels](outils/README.md)** — outils de développement, logiciels techniques et utilitaires
+* 🛠️ **[Outils & Logiciels](outils/README.md)** — répertoire d'applications web, desktop, extensions, outils réseau/serveur, sécurité et logiciels sous licence Apache
 * 📊 **[Data](data/README.md)** — formats, pipelines, analyse et qualité des données
 * 🗃️ **[Bases de données](bases-de-donnees/README.md)** — SQL, PostgreSQL, NoSQL, indexation et sauvegardes
 * 🗄️ **[Serveurs & Administration](serveurs/README.md)** — services, déploiement, supervision et maintenance
@@ -38,7 +38,7 @@ Les thèmes suivants restent présents dans la vision du dépôt et s'appuient s
 | 🐳 DevOps & Infrastructure | [devops/](devops/README.md) | Docker, Compose, CI/CD, Kubernetes/IaC |
 | 📊 Data | [data/](data/README.md) | Formats, ETL/ELT, analyse, gouvernance |
 | 🗃️ Bases de données | [bases-de-donnees/](bases-de-donnees/README.md) | SQL, PostgreSQL, Redis/MongoDB, sauvegardes |
-| 🛠️ Outils & Logiciels | [outils/](outils/README.md) | Terminal, CLI modernes, IDE, paquets |
+| 🛠️ Outils & Logiciels | [outils/](outils/README.md) | Applications web et desktop, extensions, réseau, sécurité, Apache |
 | 🗄️ Serveurs & Administration | [serveurs/](serveurs/README.md) | SSH, Nginx, supervision, maintenance |
 | 🚀 Tutoriels & Guides pratiques | [tutoriels/](tutoriels/README.md) | SSH GitHub, Docker+HTTPS, cron, dépannage |
 
