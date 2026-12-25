@@ -26,6 +26,6 @@ Les exemples ciblent une distribution Debian/Ubuntu récente, mais la plupart de
 - [Tutoriel : dépannage courant Linux](../tutoriels/depannage-courant-linux.md)
 - [Serveurs : sécurisation SSH](../serveurs/securisation-ssh-serveur.md)
 - [Cybersécurité : bonnes pratiques](../cybersecurite/bonnes-pratiques-securite.md)
-- [Outils : terminal et productivité](../outils/terminal-productivite.md)
+- [Outils : répertoire d'applications et de logiciels](../outils/README.md)
 
 [← Retour à l'accueil](../Readme.md)
