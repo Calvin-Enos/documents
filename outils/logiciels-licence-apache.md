@@ -46,6 +46,7 @@ Les projets ci-dessous ont été vérifiés comme publiés sous **Apache-2.0**. 
 | [Android Open Source Project](https://source.android.com) | Système · mobile | Apache-2.0 (AOSP) | Sources ouvertes d'Android |
 | [Helm](https://helm.sh) | CLI · Kubernetes | Apache-2.0 | Gestionnaire de paquets Kubernetes |
 | [etcd](https://etcd.io) | Base clé-valeur · cluster | Apache-2.0 | Stockage distribué de configuration |
+| [Dexie.js](https://dexie.org) | Bibliothèque · Web, mobile, desktop | Apache-2.0 | Wrapper IndexedDB offline-first |
 
 ## Projets de l'Apache Software Foundation
 
@@ -251,5 +252,17 @@ Cas d'usage clés : déployer une stack reproductible, paramétrer un chart par 
 Base clé-valeur distribuée, fortement cohérente. Kubernetes s'en sert comme magasin de configuration et d'état du cluster.
 
 Cas d'usage clés : stockage de configuration distribuée, coordination de services, backend d'état d'un orchestrateur.
+
+### Dexie.js
+
+- Site officiel : [https://dexie.org](https://dexie.org)
+- Code source : [https://github.com/dexie/Dexie.js](https://github.com/dexie/Dexie.js)
+- Licence : Apache-2.0
+
+Wrapper JavaScript/TypeScript minimaliste pour IndexedDB. Dexie simplifie le stockage local offline-first dans le navigateur, avec des requêtes Promise et une compatibilité React, Vue, Angular et Svelte. Dexie Cloud, proposé à part, ajoute synchronisation temps réel et authentification.
+
+Cas d'usage clés : application hors ligne, cache local d'une PWA, stockage structuré dans le navigateur.
+
+Voir aussi la fiche dans [Applications web et extensions](applications-web-et-extensions.md).
 
 [← Retour à l'index Outils](./README.md)

@@ -1,6 +1,6 @@
 # Applications web et extensions
 
-Applications utilisables dans le navigateur, extensions qui renforcent la confidentialité, le confort de lecture ou la gestion des mots de passe, et services cloud GPU à la demande.
+Applications utilisables dans le navigateur, extensions qui renforcent la confidentialité, le confort de lecture ou la gestion des mots de passe, outils de présentation, bibliothèques JavaScript, flux visuels, et services cloud GPU à la demande.
 
 ## Tableau récapitulatif
 
@@ -12,6 +12,12 @@ Applications utilisables dans le navigateur, extensions qui renforcent la confid
 | [Bitwarden](https://bitwarden.com) | Extension · navigateurs courants | GPL-3.0 (clients) | Remplissage du coffre de mots de passe |
 | [Excalidraw](https://excalidraw.com) | Application web | MIT | Tableaux blancs au style croquis |
 | [draw.io (diagrams.net)](https://app.diagrams.net) | Application web et desktop | Apache-2.0 | Diagrammes techniques et architecture |
+| [Prezi](https://prezi.com) | Application web · Windows, macOS, mobile | Propriétaire (Freemium) | Présentations interactives et participation en direct |
+| [Flow](https://flow.org) | CLI / JavaScript · Linux, macOS, Windows | MIT | Vérificateur de types et dialecte typé de JavaScript |
+| [Total.js Flow](https://www.totaljs.com/flow/) | Web / Node.js · auto-hébergeable | MIT | Programmation visuelle low-code, alternative à Node-RED |
+| [React Flow](https://reactflow.dev) | Bibliothèque · React, JavaScript, TypeScript | MIT (option Pro) | Éditeurs nodaux et diagrammes interactifs |
+| [js-flow.dev](https://www.js-flow.dev) | Bibliothèque · JavaScript | Non précisée (voir site officiel) | Flux interactifs légers dans le navigateur |
+| [Dexie.js](https://dexie.org) | Bibliothèque · Web, mobile, desktop | Apache-2.0 (option Dexie Cloud) | Wrapper IndexedDB offline-first |
 | [CyberChef](https://gchq.github.io/CyberChef) | Application web | Apache-2.0 | Encodage, décodage et analyse de données |
 | [Regex101](https://regex101.com) | Application web | Propriétaire | Test et explication d'expressions régulières |
 | [Hoppscotch](https://hoppscotch.io) | Application web | MIT | Client API dans le navigateur |
@@ -91,6 +97,91 @@ Cas d'usage clés : atelier d'architecture, schéma d'incident, illustration d'u
 Éditeur de diagrammes pour l'architecture, les réseaux, UML, les flux et les organigrammes. Les fichiers peuvent rester locaux ou être enregistrés dans un stockage choisi par l'utilisateur.
 
 Cas d'usage clés : schéma réseau, diagramme de déploiement, documentation d'architecture dans un dépôt.
+
+## Présentation et productivité
+
+### Prezi
+
+- Site officiel : [https://prezi.com](https://prezi.com)
+- Licence : propriétaire (Freemium)
+- Plateforme : Web, Windows, macOS, mobile
+
+Plateforme de présentations interactives (canvas zoomable, import PowerPoint/Google Slides/Canva/PDF, sondages/quiz/Q&A en direct, génération IA et partage asynchrone).
+
+Prezi permet de partir d'un support existant ou d'une description, d'animer la salle avec des activités live, puis de laisser un lien que le public peut revoir ensuite.
+
+Cas d'usage clés : cours interactif, formation avec quiz en direct, présentation à partir d'un PowerPoint existant, partage asynchrone après la session.
+
+## Bibliothèques JavaScript et flux visuels
+
+### Flow
+
+- Site officiel : [https://flow.org](https://flow.org)
+- Code source : [https://github.com/meta/flow](https://github.com/meta/flow)
+- Licence : MIT
+- Plateforme : Linux, macOS, Windows (CLI / JavaScript)
+
+Vérificateur de types statique et dialecte typé de JavaScript maintenu par Meta (syntaxe proche de TypeScript, support React natif `component`/`renders`, `match` exhaustif, objets exacts par défaut).
+
+Flow s'installe en général par projet (`flow-bin`) et vérifie les fichiers marqués `// @flow`. Le dépôt GitHub `facebook/flow` redirige aujourd'hui vers `meta/flow`.
+
+Cas d'usage clés : typer une base JavaScript, vérifier un composant React, détecter une propriété en trop avant l'exécution.
+
+### Total.js Flow
+
+- Site officiel : [https://www.totaljs.com/flow/](https://www.totaljs.com/flow/)
+- Code source : [https://github.com/totaljs/flow](https://github.com/totaljs/flow)
+- Licence : MIT
+- Plateforme : Web / Node.js, auto-hébergeable
+
+Interface de programmation visuelle low-code dans le navigateur (alternative open source à Node-RED, sans dépendance tierce, plus de 90 composants prédéfinis pour l'IoT, les API REST, l'automatisation et l'IA, exécution sur worker threads isolés).
+
+Chaque FlowStream tourne dans son propre worker. L'instance peut fonctionner en local, dans Docker, ou comme brique d'une application Total.js.
+
+Cas d'usage clés : automatiser un flux IoT, exposer une petite API REST, enchaîner des appels et des transformations, prototyper un workflow d'IA.
+
+Voir aussi la mention dans [Auto-hébergement et homelab](auto-hebergement-et-homelab.md).
+
+### React Flow
+
+- Site officiel : [https://reactflow.dev](https://reactflow.dev)
+- Code source : [https://github.com/xyflow/xyflow](https://github.com/xyflow/xyflow)
+- Licence : MIT ; une offre [React Flow Pro](https://reactflow.dev/pro) finance la maintenance
+- Plateforme : Web (React / JavaScript / TypeScript)
+
+Bibliothèque React personnalisable (par xyflow) pour construire des éditeurs nodaux, diagrammes interactifs, workflows et interfaces d'agents IA (zoom, pan, minimap, sélection multiple, nœuds React natifs).
+
+Les nœuds sont des composants React. Zoom, déplacement, sélection multiple, ajout et suppression d'éléments sont fournis dès l'installation.
+
+Cas d'usage clés : constructeur de workflow, schéma d'agent IA, éditeur de pipeline, diagramme interactif dans une application React.
+
+### js-flow.dev
+
+- Site officiel : [https://www.js-flow.dev](https://www.js-flow.dev)
+- Démos : [https://demo.js-flow.dev](https://demo.js-flow.dev)
+- Licence : non précisée (voir site officiel)
+- Plateforme : Web (JavaScript)
+
+Bibliothèque JavaScript légère pour créer, visualiser et mettre à jour des flux interactifs en temps réel dans le navigateur, avec éditeur intégré.
+
+js-flow s'appuie sur HTML, CSS et JavaScript, sans imposer Node, npm, React ou Vue. Un éditeur aide à poser les nœuds et les liaisons avant de brancher les données.
+
+Cas d'usage clés : organigramme, schéma de base, tableau de bord qui se met à jour, prototype de diagramme nodal sans framework.
+
+### Dexie.js
+
+- Site officiel : [https://dexie.org](https://dexie.org)
+- Code source : [https://github.com/dexie/Dexie.js](https://github.com/dexie/Dexie.js)
+- Licence : Apache-2.0 ; Dexie Cloud est une option commerciale de synchronisation
+- Plateforme : Web, mobile (PWA, Capacitor, Tauri), desktop (Electron)
+
+Wrapper JavaScript/TypeScript minimaliste pour IndexedDB (base de données locale offline-first dans le navigateur, requêtes réactives, compatible React/Vue/Angular/Svelte, avec option Dexie Cloud pour synchronisation temps réel et authentification).
+
+Dexie déclare les tables et les index, puis expose des requêtes Promise. Les données restent d'abord sur l'appareil ; la synchronisation cloud est optionnelle.
+
+Cas d'usage clés : application hors ligne, cache local d'une PWA, stockage structuré dans le navigateur, synchronisation multi-appareils avec Dexie Cloud.
+
+La fiche et le contexte de licence figurent aussi dans [Logiciels sous licence Apache](logiciels-licence-apache.md).
 
 ## Données, regex et API
 

@@ -185,4 +185,8 @@ Komodo relie plusieurs machines, construit des images depuis Git, déploie des s
 
 Cas d'usage clés : superviser plusieurs serveurs de lab, déployer une stack Compose, ouvrir un shell de conteneur, versionner la configuration.
 
+## Voir aussi
+
+- [Total.js Flow](applications-web-et-extensions.md) — interface de programmation visuelle low-code auto-hébergeable (Node.js), alternative open source à Node-RED.
+
 [← Retour à l'index Outils](./README.md)

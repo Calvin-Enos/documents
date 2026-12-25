@@ -9,7 +9,7 @@ Chaque fiche indique le **lien officiel**, la plateforme, la licence et une desc
 | Catégorie | Contenu |
 | --- | --- |
 | [Applications desktop](applications-desktop.md) | Fichiers, éditeurs, productivité, transfert, bases de données, multimédia et sécurité locale |
-| [Applications web et extensions](applications-web-et-extensions.md) | Outils en ligne, clients API, documentation, extensions et cloud GPU |
+| [Applications web et extensions](applications-web-et-extensions.md) | Outils en ligne, présentations, bibliothèques JavaScript, flux visuels, clients API, documentation, extensions et cloud GPU |
 | [Réseaux, proxy et serveurs](reseaux-proxy-et-serveurs.md) | VPN mesh, reverse proxy, DNS, capture et supervision |
 | [Auto-hébergement et homelab](auto-hebergement-et-homelab.md) | Documents, photos, médias, PDF, caméras, e-mail et déploiement |
 | [Sécurité et pentest](securite-et-pentest.md) | Audit défensif, scan autorisé, secrets et durcissement |
