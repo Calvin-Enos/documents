@@ -8,7 +8,7 @@ Ce dépôt rassemble des documents, tutoriels, commandes, guides et ressources p
 
 La documentation couvre notamment :
 
-* 🐧 **[Linux & Systèmes](linux/README.md)** — commandes, administration système, Bash, services et configuration
+* 🐧 **[Linux & Systèmes](linux/README.md)** — commandes, administration système, Bash, services, configuration et sécurisation
 * 🌿 **[Git & GitHub](git/README.md)** — gestion de versions, branches, workflows et bonnes pratiques
 * 💻 **[Développement](developpement/README.md)** — langages, frameworks, API, bases de données et environnements de développement
 * ☁️ **[Cloud Computing](cloud/README.md)** — AWS, Azure, Google Cloud, services cloud, déploiement et infrastructure
@@ -28,7 +28,7 @@ Les thèmes suivants restent présents dans la vision du dépôt et s'appuient s
 
 | Domaine | Dossier | Contenu principal |
 | --- | --- | --- |
-| 🐧 Linux & Systèmes | [linux/](linux/README.md) | Commandes, permissions, Bash, systemd |
+| 🐧 Linux & Systèmes | [linux/](linux/README.md) | Commandes, permissions, Bash, systemd, sécurisation |
 | 🌿 Git & GitHub | [git/](git/README.md) | Commandes, branches, conflits, GitHub |
 | 💻 Développement | [developpement/](developpement/README.md) | Qualité de code, API REST, Python, JS/TS |
 | ☁️ Cloud Computing | [cloud/](cloud/README.md) | Fondamentaux, AWS/Azure/GCP, IAM, déploiement |
