@@ -8,21 +8,39 @@ Ce dépôt rassemble des documents, tutoriels, commandes, guides et ressources p
 
 La documentation couvre notamment :
 
-* 🐧 **Linux & Systèmes** — commandes, administration système, Bash, services et configuration
-* 🌿 **Git & GitHub** — gestion de versions, branches, workflows et bonnes pratiques
-* 💻 **Développement** — langages, frameworks, API, bases de données et environnements de développement
-* ☁️ **Cloud Computing** — AWS, Azure, Google Cloud, services cloud, déploiement et infrastructure
-* 🤖 **Intelligence Artificielle** — IA, Machine Learning, outils, modèles et applications
-* 🔐 **Cybersécurité** — sécurité des systèmes, réseaux, authentification, bonnes pratiques et outils
-* 🌐 **Réseaux** — protocoles, configuration, DNS, HTTP, TCP/IP et outils réseau
-* 🐳 **DevOps & Infrastructure** — Docker, CI/CD, automatisation, conteneurs et infrastructure as code
-* 🛠️ **Outils & Logiciels** — outils de développement, logiciels techniques et utilitaires
-* 📊 **Data & Bases de données** — SQL, NoSQL, traitement et gestion des données
-* 📱 **Développement Web & Mobile** — frontend, backend, applications web et mobiles
-* 🗄️ **Serveurs & Administration** — services, déploiement, supervision et maintenance
-* 🧩 **Architecture & Systèmes distribués** — microservices, APIs, systèmes distribués et scalabilité
-* 📦 **Conteneurisation & Orchestration** — Docker, Kubernetes et technologies associées
-* 🚀 **Tutoriels & Guides pratiques** — procédures, solutions aux problèmes courants et retours d'expérience
+* 🐧 **[Linux & Systèmes](linux/README.md)** — commandes, administration système, Bash, services et configuration
+* 🌿 **[Git & GitHub](git/README.md)** — gestion de versions, branches, workflows et bonnes pratiques
+* 💻 **[Développement](developpement/README.md)** — langages, frameworks, API, bases de données et environnements de développement
+* ☁️ **[Cloud Computing](cloud/README.md)** — AWS, Azure, Google Cloud, services cloud, déploiement et infrastructure
+* 🤖 **[Intelligence Artificielle](intelligence-artificielle/README.md)** — IA, Machine Learning, outils, modèles et applications
+* 🔐 **[Cybersécurité](cybersecurite/README.md)** — sécurité des systèmes, réseaux, authentification, bonnes pratiques et outils
+* 🌐 **[Réseaux](reseaux/README.md)** — protocoles, configuration, DNS, HTTP, TCP/IP et outils réseau
+* 🐳 **[DevOps & Infrastructure](devops/README.md)** — Docker, CI/CD, automatisation, conteneurs et infrastructure as code
+* 🛠️ **[Outils & Logiciels](outils/README.md)** — outils de développement, logiciels techniques et utilitaires
+* 📊 **[Data](data/README.md)** — formats, pipelines, analyse et qualité des données
+* 🗃️ **[Bases de données](bases-de-donnees/README.md)** — SQL, PostgreSQL, NoSQL, indexation et sauvegardes
+* 🗄️ **[Serveurs & Administration](serveurs/README.md)** — services, déploiement, supervision et maintenance
+* 🚀 **[Tutoriels & Guides pratiques](tutoriels/README.md)** — procédures, solutions aux problèmes courants et retours d'expérience
+
+Les thèmes suivants restent présents dans la vision du dépôt et s'appuient sur les domaines ci-dessus : développement web et mobile, architecture et systèmes distribués, conteneurisation et orchestration.
+
+## 🗺️ Index des domaines
+
+| Domaine | Dossier | Contenu principal |
+| --- | --- | --- |
+| 🐧 Linux & Systèmes | [linux/](linux/README.md) | Commandes, permissions, Bash, systemd |
+| 🌿 Git & GitHub | [git/](git/README.md) | Commandes, branches, conflits, GitHub |
+| 💻 Développement | [developpement/](developpement/README.md) | Qualité de code, API REST, Python, JS/TS |
+| ☁️ Cloud Computing | [cloud/](cloud/README.md) | Fondamentaux, AWS/Azure/GCP, IAM, déploiement |
+| 🤖 Intelligence Artificielle | [intelligence-artificielle/](intelligence-artificielle/README.md) | IA/ML, prompts, RAG, outils |
+| 🔐 Cybersécurité | [cybersecurite/](cybersecurite/README.md) | Hygiène, OWASP, TLS/SSH, audit |
+| 🌐 Réseaux | [reseaux/](reseaux/README.md) | TCP/IP, DNS/HTTP, diagnostic, pare-feu/VPN |
+| 🐳 DevOps & Infrastructure | [devops/](devops/README.md) | Docker, Compose, CI/CD, Kubernetes/IaC |
+| 📊 Data | [data/](data/README.md) | Formats, ETL/ELT, analyse, gouvernance |
+| 🗃️ Bases de données | [bases-de-donnees/](bases-de-donnees/README.md) | SQL, PostgreSQL, Redis/MongoDB, sauvegardes |
+| 🛠️ Outils & Logiciels | [outils/](outils/README.md) | Terminal, CLI modernes, IDE, paquets |
+| 🗄️ Serveurs & Administration | [serveurs/](serveurs/README.md) | SSH, Nginx, supervision, maintenance |
+| 🚀 Tutoriels & Guides pratiques | [tutoriels/](tutoriels/README.md) | SSH GitHub, Docker+HTTPS, cron, dépannage |
 
 ## 🎯 Objectif
 
@@ -32,7 +50,7 @@ Les documents sont principalement rédigés au format **Markdown (`.md`)**, afin
 
 ## 🗂️ Organisation
 
-Les documents seront organisés par domaine afin de faciliter leur consultation.
+Les documents sont organisés par domaine afin de faciliter leur consultation.
 
 ```text
 documents/
@@ -51,13 +69,13 @@ documents/
 └── tutoriels/
 ```
 
-Cette organisation pourra évoluer au fur et à mesure que la documentation s'enrichira.
+Chaque dossier contient un `README.md` d'index et plusieurs guides pratiques. Cette organisation pourra évoluer au fur et à mesure que la documentation s'enrichira.
 
 ## 🤝 Contribution
 
 Cette documentation est publique et peut être améliorée au fil du temps.
 
-Les corrections, suggestions, nouveaux documents et améliorations sont les bienvenus.
+Les corrections, suggestions, nouveaux documents et améliorations sont les bienvenus. Consultez le guide [CONTRIBUTING.md](CONTRIBUTING.md) pour le format, les conventions de nommage et le processus de pull request.
 
 ## 📄 Licence
 
