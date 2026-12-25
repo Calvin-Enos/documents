@@ -1,6 +1,6 @@
 # Applications web et extensions
 
-Applications utilisables dans le navigateur, extensions qui renforcent la confidentialité, le confort de lecture ou la gestion des mots de passe, outils de présentation, bibliothèques JavaScript, flux visuels, et services cloud GPU à la demande.
+Applications utilisables dans le navigateur, extensions qui renforcent la confidentialité, le confort de lecture ou la gestion des mots de passe, outils de présentation, canvas, tours guidés, bibliothèques JavaScript, flux visuels, design, tests, et services cloud GPU à la demande.
 
 ## Tableau récapitulatif
 
@@ -12,12 +12,27 @@ Applications utilisables dans le navigateur, extensions qui renforcent la confid
 | [Bitwarden](https://bitwarden.com) | Extension · navigateurs courants | GPL-3.0 (clients) | Remplissage du coffre de mots de passe |
 | [Excalidraw](https://excalidraw.com) | Application web | MIT | Tableaux blancs au style croquis |
 | [draw.io (diagrams.net)](https://app.diagrams.net) | Application web et desktop | Apache-2.0 | Diagrammes techniques et architecture |
+| [tldraw](https://tldraw.dev) | SDK · React | Licence tldraw (clé en production) | Tableau blanc infini et canvas collaboratif |
+| [Mermaid](https://mermaid.js.org) | Bibliothèque · JavaScript | MIT | Diagrammes générés depuis du texte |
+| [Cytoscape.js](https://js.cytoscape.org) | Bibliothèque · JavaScript | MIT | Visualisation et analyse de graphes |
 | [Prezi](https://prezi.com) | Application web · Windows, macOS, mobile | Propriétaire (Freemium) | Présentations interactives et participation en direct |
-| [Flow](https://flow.org) | CLI / JavaScript · Linux, macOS, Windows | MIT | Vérificateur de types et dialecte typé de JavaScript |
+| [Driver.js](https://driverjs.com) | Bibliothèque · JavaScript | MIT | Visites guidées et mise en avant d'éléments UI |
+| [Shepherd.js](https://shepherdjs.dev) | Bibliothèque · JavaScript | AGPL-3.0 ou licence commerciale | Visites guidées interactives pour applications web |
 | [Total.js Flow](https://www.totaljs.com/flow/) | Web / Node.js · auto-hébergeable | MIT | Programmation visuelle low-code, alternative à Node-RED |
 | [React Flow](https://reactflow.dev) | Bibliothèque · React, JavaScript, TypeScript | MIT (option Pro) | Éditeurs nodaux et diagrammes interactifs |
 | [js-flow.dev](https://www.js-flow.dev) | Bibliothèque · JavaScript | Non précisée (voir site officiel) | Flux interactifs légers dans le navigateur |
+| [Rete.js](https://retejs.org) | Framework · TypeScript | MIT | Éditeurs visuels nodaux multi-frameworks |
+| [Flow](https://flow.org) | CLI / JavaScript · Linux, macOS, Windows | MIT | Vérificateur de types et dialecte typé de JavaScript |
 | [Dexie.js](https://dexie.org) | Bibliothèque · Web, mobile, desktop | Apache-2.0 (option Dexie Cloud) | Wrapper IndexedDB offline-first |
+| [TanStack](https://tanstack.com) | Suite · React, Vue, Svelte, Solid | MIT | Table, Query, Router, Form et Virtual headless |
+| [Motion](https://motion.dev) | Bibliothèque · React, JavaScript | MIT | Animations fluides, anciennement Framer Motion |
+| [GSAP](https://gsap.com) | Bibliothèque · JavaScript | Licence Standard GSAP | Moteur d'animation haute performance |
+| [Tiptap](https://tiptap.dev) | Éditeur · JavaScript, TypeScript | MIT (cœur) ; extensions Pro commerciales | Éditeur de texte riche headless |
+| [RxDB](https://rxdb.info) | Bibliothèque · JavaScript | Apache-2.0 (cœur) ; plugins Premium | Base locale offline-first réactive |
+| [Zod](https://zod.dev) | Bibliothèque · TypeScript | MIT | Validation de schémas avec inférence de types |
+| [Penpot](https://penpot.app) | Application web · auto-hébergeable | MPL-2.0 | Design UI/UX et prototypage, alternative à Figma |
+| [Storybook](https://storybook.js.org) | Atelier · JavaScript, TypeScript | MIT | Développement et documentation de composants UI |
+| [Playwright](https://playwright.dev) | Framework · Chromium, Firefox, WebKit | Apache-2.0 | Tests end-to-end multi-navigateurs |
 | [CyberChef](https://gchq.github.io/CyberChef) | Application web | Apache-2.0 | Encodage, décodage et analyse de données |
 | [Regex101](https://regex101.com) | Application web | Propriétaire | Test et explication d'expressions régulières |
 | [Hoppscotch](https://hoppscotch.io) | Application web | MIT | Client API dans le navigateur |
@@ -73,7 +88,7 @@ Extension du gestionnaire Bitwarden. Elle remplit les identifiants, génère des
 
 Cas d'usage clés : connexion quotidienne, génération d'un mot de passe unique, accès au coffre d'équipe depuis le navigateur.
 
-## Schémas et notes visuelles
+## Schémas, canvas et diagrammes
 
 ### Excalidraw
 
@@ -98,6 +113,41 @@ Cas d'usage clés : atelier d'architecture, schéma d'incident, illustration d'u
 
 Cas d'usage clés : schéma réseau, diagramme de déploiement, documentation d'architecture dans un dépôt.
 
+### tldraw
+
+- Site officiel : [https://tldraw.dev](https://tldraw.dev)
+- Code source : [https://github.com/tldraw/tldraw](https://github.com/tldraw/tldraw)
+- Licence : [licence tldraw](https://tldraw.dev/community/license) ; le SDK est utilisable en développement, une clé d'essai, commerciale ou hobby est requise en production
+- Plateforme : SDK React, navigateur
+
+SDK React de tableau blanc infini et de canvas collaboratif. tldraw fournit le dessin, les formes, la sélection, le zoom, et peut synchroniser plusieurs utilisateurs sur le même canevas.
+
+Le code est disponible, mais la licence n'est pas une licence open source permissive. En production, le SDK s'arrête sans clé valide.
+
+Cas d'usage clés : tableau blanc produit, annotation collaborative, outil de diagrammes intégré à une application React.
+
+### Mermaid
+
+- Site officiel : [https://mermaid.js.org](https://mermaid.js.org)
+- Code source : [https://github.com/mermaid-js/mermaid](https://github.com/mermaid-js/mermaid)
+- Licence : MIT
+- Plateforme : navigateur, Node.js, et nombreux générateurs de documentation
+
+Génération de diagrammes (flux, séquences, architecture, Gantt) depuis du Markdown ou du texte. Mermaid transforme une description courte en schéma, sans éditeur graphique obligatoire.
+
+Cas d'usage clés : diagramme dans un README, séquence d'API, planning Gantt, schéma d'architecture versionné avec le code.
+
+### Cytoscape.js
+
+- Site officiel : [https://js.cytoscape.org](https://js.cytoscape.org)
+- Code source : [https://github.com/cytoscape/cytoscape.js](https://github.com/cytoscape/cytoscape.js)
+- Licence : MIT
+- Plateforme : navigateur, JavaScript
+
+Bibliothèque JavaScript de visualisation et d'analyse de graphes et réseaux complexes. Cytoscape.js affiche nœuds et arêtes, applique des mises en page, et expose des algorithmes de graphe.
+
+Cas d'usage clés : cartographier un réseau, explorer des dépendances, visualiser un graphe métier interactif.
+
 ## Présentation et productivité
 
 ### Prezi
@@ -112,20 +162,32 @@ Prezi permet de partir d'un support existant ou d'une description, d'animer la s
 
 Cas d'usage clés : cours interactif, formation avec quiz en direct, présentation à partir d'un PowerPoint existant, partage asynchrone après la session.
 
-## Bibliothèques JavaScript et flux visuels
+## Tours guidés
 
-### Flow
+### Driver.js
 
-- Site officiel : [https://flow.org](https://flow.org)
-- Code source : [https://github.com/meta/flow](https://github.com/meta/flow)
+- Site officiel : [https://driverjs.com](https://driverjs.com)
+- Code source : [https://github.com/nilbuild/driver.js](https://github.com/nilbuild/driver.js)
 - Licence : MIT
-- Plateforme : Linux, macOS, Windows (CLI / JavaScript)
+- Plateforme : navigateur, JavaScript, sans dépendance
 
-Vérificateur de types statique et dialecte typé de JavaScript maintenu par Meta (syntaxe proche de TypeScript, support React natif `component`/`renders`, `match` exhaustif, objets exacts par défaut).
+Librairie JavaScript légère, sans dépendance, pour les visites guidées, l'onboarding et la mise en avant d'éléments d'interface. Driver.js assombrit la page et met en lumière l'élément courant, étape par étape.
 
-Flow s'installe en général par projet (`flow-bin`) et vérifie les fichiers marqués `// @flow`. Le dépôt GitHub `facebook/flow` redirige aujourd'hui vers `meta/flow`.
+Cas d'usage clés : première visite d'un produit, tutoriel d'un formulaire, mise en avant d'un nouveau bouton.
 
-Cas d'usage clés : typer une base JavaScript, vérifier un composant React, détecter une propriété en trop avant l'exécution.
+### Shepherd.js
+
+- Site officiel : [https://shepherdjs.dev](https://shepherdjs.dev)
+- Documentation : [https://docs.shepherdjs.dev](https://docs.shepherdjs.dev)
+- Code source : [https://github.com/shipshapecode/shepherd](https://github.com/shipshapecode/shepherd)
+- Licence : AGPL-3.0 pour l'usage open source et non commercial ; une [licence commerciale](https://docs.shepherdjs.dev/guides/license/) est requise pour un usage commercial ou propriétaire. Les versions jusqu'à 13.0.3 étaient sous MIT
+- Plateforme : navigateur, JavaScript, avec des wrappers de frameworks
+
+Visites guidées interactives et personnalisables pour applications web. Shepherd.js enchaîne des étapes ancrées à des éléments de la page, avec texte, boutons et positionnement.
+
+Cas d'usage clés : parcours d'accueil, aide contextuelle, démonstration d'un flux en plusieurs écrans.
+
+## Éditeurs nodaux et flux visuels
 
 ### Total.js Flow
 
@@ -168,6 +230,34 @@ js-flow s'appuie sur HTML, CSS et JavaScript, sans imposer Node, npm, React ou V
 
 Cas d'usage clés : organigramme, schéma de base, tableau de bord qui se met à jour, prototype de diagramme nodal sans framework.
 
+### Rete.js
+
+- Site officiel : [https://retejs.org](https://retejs.org)
+- Code source : [https://github.com/retejs/rete](https://github.com/retejs/rete)
+- Licence : MIT
+- Plateforme : TypeScript ; rendus React, Vue, Angular et Svelte
+
+Framework TypeScript d'éditeurs visuels nodaux, compatible React, Vue, Angular et Svelte. Rete.js fournit le graphe, les connexions et le moteur de traitement ; l'interface se branche ensuite sur le framework choisi.
+
+Cas d'usage clés : éditeur de pipeline visuel, outil de règles métier, prototype de programmation nodale dans une application existante.
+
+Voir aussi [n8n](auto-hebergement-et-homelab.md) pour une plateforme d'automatisation visuelle auto-hébergeable.
+
+## Bibliothèques JavaScript et TypeScript
+
+### Flow
+
+- Site officiel : [https://flow.org](https://flow.org)
+- Code source : [https://github.com/meta/flow](https://github.com/meta/flow)
+- Licence : MIT
+- Plateforme : Linux, macOS, Windows (CLI / JavaScript)
+
+Vérificateur de types statique et dialecte typé de JavaScript maintenu par Meta (syntaxe proche de TypeScript, support React natif `component`/`renders`, `match` exhaustif, objets exacts par défaut).
+
+Flow s'installe en général par projet (`flow-bin`) et vérifie les fichiers marqués `// @flow`. Le dépôt GitHub `facebook/flow` redirige aujourd'hui vers `meta/flow`.
+
+Cas d'usage clés : typer une base JavaScript, vérifier un composant React, détecter une propriété en trop avant l'exécution.
+
 ### Dexie.js
 
 - Site officiel : [https://dexie.org](https://dexie.org)
@@ -180,6 +270,119 @@ Wrapper JavaScript/TypeScript minimaliste pour IndexedDB (base de données local
 Dexie déclare les tables et les index, puis expose des requêtes Promise. Les données restent d'abord sur l'appareil ; la synchronisation cloud est optionnelle.
 
 Cas d'usage clés : application hors ligne, cache local d'une PWA, stockage structuré dans le navigateur, synchronisation multi-appareils avec Dexie Cloud.
+
+La fiche et le contexte de licence figurent aussi dans [Logiciels sous licence Apache](logiciels-licence-apache.md).
+
+### TanStack
+
+- Site officiel : [https://tanstack.com](https://tanstack.com)
+- Code source : [https://github.com/TanStack](https://github.com/TanStack)
+- Licence : MIT
+- Plateforme : JavaScript, TypeScript ; React, Vue, Svelte et Solid selon le paquet
+
+Suite headless de référence (Table, Query, Router, Form, Virtual) pour React, Vue, Svelte et Solid. Chaque paquet résout un besoin d'interface sans imposer de style visuel.
+
+Query gère le cache et le rechargement des données serveur. Table construit des grilles. Router décrit les routes. Form gère l'état des formulaires. Virtual n'affiche que les lignes visibles d'une longue liste.
+
+Cas d'usage clés : tableau filtrable, cache d'API, navigation typée, formulaire complexe, liste de plusieurs milliers de lignes.
+
+### Motion
+
+- Site officiel : [https://motion.dev](https://motion.dev)
+- Code source : [https://github.com/motiondivision/motion](https://github.com/motiondivision/motion)
+- Licence : MIT
+- Plateforme : React, JavaScript ; support Vue également documenté
+
+Bibliothèque d'animations fluides pour React et JavaScript, anciennement Framer Motion. Motion anime propriétés, gestes, mises en page et sorties de composants, avec une API déclarative.
+
+Cas d'usage clés : transition de page, animation d'ouverture d'un panneau, geste de glisser, micro-interaction d'interface.
+
+### GSAP
+
+- Site officiel : [https://gsap.com](https://gsap.com)
+- Code source : [https://github.com/greensock/GSAP](https://github.com/greensock/GSAP)
+- Licence : [licence Standard GSAP](https://gsap.com/licensing/) de Webflow ; usage gratuit, y compris commercial, avec restriction sur les outils visuels qui concurrencent Webflow
+- Plateforme : navigateur, JavaScript
+
+Moteur d'animation haute performance pour le web (timelines, ScrollTrigger, SVG). GSAP enchaîne des animations précises, y compris au défilement, sur le DOM, le canvas ou SVG.
+
+GSAP n'est pas publié sous une licence open source OSI. La licence Standard autorise l'usage courant sur un site ou une application, et interdit certains constructeurs visuels concurrents de Webflow.
+
+Cas d'usage clés : animation au scroll, timeline d'introduction, morphing SVG, séquence marketing fluide.
+
+### Tiptap
+
+- Site officiel : [https://tiptap.dev](https://tiptap.dev)
+- Code source : [https://github.com/ueberdosis/tiptap](https://github.com/ueberdosis/tiptap)
+- Licence : MIT pour le cœur open source ; certaines extensions Pro (collaboration avancée, commentaires, conversion, IA) restent commerciales
+- Plateforme : JavaScript, TypeScript ; intégrations React, Vue et autres
+
+Éditeur de texte riche headless basé sur ProseMirror, modulaire et collaboratif. Tiptap n'impose pas d'interface : vous assemblez les extensions et le rendu dont l'application a besoin.
+
+Cas d'usage clés : éditeur de documentation, commentaires riches, prise de notes collaborative, champ de contenu dans un back-office.
+
+### RxDB
+
+- Site officiel : [https://rxdb.info](https://rxdb.info)
+- Code source : [https://github.com/pubkey/rxdb](https://github.com/pubkey/rxdb)
+- Licence : Apache-2.0 pour le cœur open source ; les plugins Premium sont sous licence commerciale ([offre Premium](https://rxdb.info/premium/))
+- Plateforme : JavaScript ; navigateur, Node.js, mobile et desktop selon le stockage
+
+Base de données locale offline-first réactive pour JavaScript, avec synchronisation. RxDB observe les requêtes, réplique vers un backend existant, et fonctionne sur plusieurs runtimes.
+
+Le cœur Apache-2.0 inclut la réplication, les requêtes réactives et des stockages par défaut. Certains stockages plus rapides et des plugins de production font partie de l'offre Premium.
+
+Cas d'usage clés : application locale-first, synchronisation hors ligne, liste réactive, réplication vers une API déjà en place.
+
+La fiche et le contexte de licence figurent aussi dans [Logiciels sous licence Apache](logiciels-licence-apache.md).
+
+### Zod
+
+- Site officiel : [https://zod.dev](https://zod.dev)
+- Code source : [https://github.com/colinhacks/zod](https://github.com/colinhacks/zod)
+- Licence : MIT
+- Plateforme : TypeScript, JavaScript
+
+Validation de schémas TypeScript-first, avec inférence automatique des types. Zod décrit la forme attendue d'une donnée, la vérifie à l'exécution, et en déduit le type TypeScript.
+
+Cas d'usage clés : valider le corps d'une requête, parser une variable d'environnement, sécuriser un formulaire, typer une réponse d'API.
+
+## Design, composants et tests
+
+### Penpot
+
+- Site officiel : [https://penpot.app](https://penpot.app)
+- Code source : [https://github.com/penpot/penpot](https://github.com/penpot/penpot)
+- Licence : MPL-2.0
+- Plateforme : application web ; auto-hébergement possible
+
+Outil de design UI/UX et de prototypage open source, basé sur les standards web, alternative à Figma. Penpot sert à concevoir des interfaces, des composants et des prototypes interactifs, en équipe.
+
+Cas d'usage clés : maquette d'écran, système de design, prototype cliquable, revue de parcours avec les développeurs.
+
+Voir aussi la fiche dans [Auto-hébergement et homelab](auto-hebergement-et-homelab.md).
+
+### Storybook
+
+- Site officiel : [https://storybook.js.org](https://storybook.js.org)
+- Code source : [https://github.com/storybookjs/storybook](https://github.com/storybookjs/storybook)
+- Licence : MIT
+- Plateforme : atelier local ou publié, JavaScript et TypeScript
+
+Atelier isolé pour développer, tester visuellement et documenter des composants UI. Chaque état d'un composant devient une story, consultable hors de l'application complète.
+
+Cas d'usage clés : développer un bouton dans tous ses états, documenter un design system, contrôler un rendu avant intégration.
+
+### Playwright
+
+- Site officiel : [https://playwright.dev](https://playwright.dev)
+- Code source : [https://github.com/microsoft/playwright](https://github.com/microsoft/playwright)
+- Licence : Apache-2.0
+- Plateforme : Chromium, Firefox et WebKit ; Windows, macOS, Linux
+
+Framework de tests end-to-end multi-navigateurs maintenu par Microsoft. Playwright pilote un navigateur, attend les éléments de façon fiable, et peut enregistrer traces, captures et vidéos.
+
+Cas d'usage clés : parcours de connexion, non-régression d'un formulaire, test sur plusieurs moteurs de navigateur, capture d'un échec en CI.
 
 La fiche et le contexte de licence figurent aussi dans [Logiciels sous licence Apache](logiciels-licence-apache.md).
 

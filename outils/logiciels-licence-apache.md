@@ -47,6 +47,9 @@ Les projets ci-dessous ont été vérifiés comme publiés sous **Apache-2.0**. 
 | [Helm](https://helm.sh) | CLI · Kubernetes | Apache-2.0 | Gestionnaire de paquets Kubernetes |
 | [etcd](https://etcd.io) | Base clé-valeur · cluster | Apache-2.0 | Stockage distribué de configuration |
 | [Dexie.js](https://dexie.org) | Bibliothèque · Web, mobile, desktop | Apache-2.0 | Wrapper IndexedDB offline-first |
+| [RxDB](https://rxdb.info) | Bibliothèque · JavaScript | Apache-2.0 (cœur) | Base locale offline-first réactive |
+| [Playwright](https://playwright.dev) | Framework · multi-navigateurs | Apache-2.0 | Tests end-to-end Chromium, Firefox et WebKit |
+| [Coolify](https://coolify.io) | PaaS · auto-hébergé | Apache-2.0 | Déploiement d'applications sur vos serveurs |
 
 ## Projets de l'Apache Software Foundation
 
@@ -264,5 +267,41 @@ Wrapper JavaScript/TypeScript minimaliste pour IndexedDB. Dexie simplifie le sto
 Cas d'usage clés : application hors ligne, cache local d'une PWA, stockage structuré dans le navigateur.
 
 Voir aussi la fiche dans [Applications web et extensions](applications-web-et-extensions.md).
+
+### RxDB
+
+- Site officiel : [https://rxdb.info](https://rxdb.info)
+- Code source : [https://github.com/pubkey/rxdb](https://github.com/pubkey/rxdb)
+- Licence : Apache-2.0 pour le cœur open source ; les plugins Premium sont sous licence commerciale
+
+Base de données locale offline-first réactive pour JavaScript. Le cœur Apache-2.0 couvre les schémas, les requêtes, la réplication et des stockages par défaut. Certains stockages de production et plugins avancés font partie de l'offre Premium.
+
+Cas d'usage clés : application locale-first, synchronisation hors ligne, liste réactive.
+
+Voir aussi la fiche dans [Applications web et extensions](applications-web-et-extensions.md).
+
+### Playwright
+
+- Site officiel : [https://playwright.dev](https://playwright.dev)
+- Code source : [https://github.com/microsoft/playwright](https://github.com/microsoft/playwright)
+- Licence : Apache-2.0
+
+Framework de tests end-to-end maintenu par Microsoft. Playwright pilote Chromium, Firefox et WebKit avec une seule API, et produit traces, captures et vidéos pour diagnostiquer un échec.
+
+Cas d'usage clés : parcours de connexion, non-régression d'interface, test multi-navigateurs en CI.
+
+Voir aussi la fiche dans [Applications web et extensions](applications-web-et-extensions.md).
+
+### Coolify
+
+- Site officiel : [https://coolify.io](https://coolify.io)
+- Code source : [https://github.com/coollabsio/coolify](https://github.com/coollabsio/coolify)
+- Licence : Apache-2.0
+
+PaaS open source auto-hébergeable. Coolify déploie sites, applications, bases et services en un clic sur vos serveurs, comme alternative à Vercel, Heroku ou Netlify.
+
+Cas d'usage clés : déployer depuis Git, héberger une petite stack sur un VPS, garder le contrôle de l'infrastructure.
+
+Voir aussi la fiche dans [Auto-hébergement et homelab](auto-hebergement-et-homelab.md).
 
 [← Retour à l'index Outils](./README.md)
