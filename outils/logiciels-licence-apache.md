@@ -304,4 +304,32 @@ Cas d'usage clés : déployer depuis Git, héberger une petite stack sur un VPS,
 
 Voir aussi la fiche dans [Auto-hébergement et homelab](auto-hebergement-et-homelab.md).
 
+## Aperçus officiels
+
+Visuels officiels des outils Apache-2.0 ajoutés dans cette série, enregistrés localement. Chaque image provient du site officiel ou du dépôt GitHub du projet.
+
+### Dexie.js
+
+![Aperçu officiel — Dexie.js](assets/screenshots/dexie.webp)
+
+Source : [https://dexie.org](https://dexie.org)
+
+### RxDB
+
+![Aperçu officiel — RxDB](assets/screenshots/rxdb.webp)
+
+Source : [https://rxdb.info](https://rxdb.info)
+
+### Playwright
+
+![Aperçu officiel — Playwright](assets/screenshots/playwright.webp)
+
+Source : [documentation officielle Playwright](https://playwright.dev/docs/intro)
+
+### Coolify
+
+![Aperçu officiel — Coolify](assets/screenshots/coolify.webp)
+
+Source : [dépôt GitHub coollabsio/coolify](https://github.com/coollabsio/coolify)
+
 [← Retour à l'index Outils](./README.md)

@@ -480,4 +480,134 @@ Un workspace donne un accès root, un terminal navigateur, SSH ou JupyterLab. Le
 
 Cas d'usage clés : inférence d'un modèle ouvert, essai LoRA sur une seule carte, rendu 3D, session Jupyter temporaire.
 
+## Aperçus officiels
+
+Visuels officiels des outils ajoutés dans cette série, enregistrés localement. Chaque image provient du site officiel ou du dépôt GitHub du projet.
+
+### tldraw
+
+![Aperçu officiel — tldraw](assets/screenshots/tldraw.webp)
+
+Source : [https://tldraw.dev](https://tldraw.dev)
+
+### Mermaid
+
+![Aperçu officiel — Mermaid](assets/screenshots/mermaid.webp)
+
+Source : [dépôt GitHub mermaid-js/mermaid](https://github.com/mermaid-js/mermaid)
+
+### Cytoscape.js
+
+![Aperçu officiel — Cytoscape.js](assets/screenshots/cytoscape.webp)
+
+Source : [dépôt GitHub cytoscape/cytoscape.js](https://github.com/cytoscape/cytoscape.js)
+
+### Prezi
+
+![Aperçu officiel — Prezi](assets/screenshots/prezi.webp)
+
+Source : [https://prezi.com](https://prezi.com)
+
+### Driver.js
+
+![Aperçu officiel — Driver.js](assets/screenshots/driverjs.webp)
+
+Source : [https://driverjs.com](https://driverjs.com)
+
+### Shepherd.js
+
+![Aperçu officiel — Shepherd.js](assets/screenshots/shepherdjs.webp)
+
+Source : [https://shepherdjs.dev](https://shepherdjs.dev)
+
+### Total.js Flow
+
+![Aperçu officiel — Total.js Flow](assets/screenshots/totaljs-flow.webp)
+
+Source : [https://www.totaljs.com/flow/](https://www.totaljs.com/flow/)
+
+### React Flow
+
+![Aperçu officiel — React Flow](assets/screenshots/react-flow.webp)
+
+Source : [https://reactflow.dev](https://reactflow.dev)
+
+### js-flow.dev
+
+![Aperçu officiel — js-flow.dev](assets/screenshots/js-flow.webp)
+
+Source : [https://www.js-flow.dev](https://www.js-flow.dev)
+
+### Rete.js
+
+![Aperçu officiel — Rete.js](assets/screenshots/retejs.webp)
+
+Source : [https://retejs.org](https://retejs.org)
+
+### Flow
+
+![Aperçu officiel — Flow](assets/screenshots/flow.webp)
+
+Source : [https://flow.org](https://flow.org)
+
+### Dexie.js
+
+![Aperçu officiel — Dexie.js](assets/screenshots/dexie.webp)
+
+Source : [https://dexie.org](https://dexie.org)
+
+### TanStack
+
+![Aperçu officiel — TanStack](assets/screenshots/tanstack.webp)
+
+Source : [https://tanstack.com/query/latest](https://tanstack.com/query/latest)
+
+### Motion
+
+![Aperçu officiel — Motion](assets/screenshots/motion.webp)
+
+Source : [https://motion.dev/examples](https://motion.dev/examples)
+
+### GSAP
+
+![Aperçu officiel — GSAP](assets/screenshots/gsap.webp)
+
+Source : [https://gsap.com/docs/v3/](https://gsap.com/docs/v3/)
+
+### Tiptap
+
+![Aperçu officiel — Tiptap](assets/screenshots/tiptap.webp)
+
+Source : [https://tiptap.dev](https://tiptap.dev)
+
+### RxDB
+
+![Aperçu officiel — RxDB](assets/screenshots/rxdb.webp)
+
+Source : [https://rxdb.info](https://rxdb.info)
+
+### Zod
+
+![Aperçu officiel — Zod](assets/screenshots/zod.webp)
+
+Source : [https://zod.dev](https://zod.dev)
+
+### Penpot
+
+![Aperçu officiel — Penpot](assets/screenshots/penpot.webp)
+
+Source : [https://penpot.app](https://penpot.app)
+
+### Storybook
+
+![Aperçu officiel — Storybook](assets/screenshots/storybook.webp)
+
+Source : [https://storybook.js.org](https://storybook.js.org)
+
+### Playwright
+
+![Aperçu officiel — Playwright](assets/screenshots/playwright.webp)
+
+Source : [documentation officielle Playwright](https://playwright.dev/docs/intro)
+
 [← Retour à l'index Outils](./README.md)

@@ -241,6 +241,34 @@ Komodo relie plusieurs machines, construit des images depuis Git, déploie des s
 
 Cas d'usage clés : superviser plusieurs serveurs de lab, déployer une stack Compose, ouvrir un shell de conteneur, versionner la configuration.
 
+## Aperçus officiels
+
+Visuels officiels des outils auto-hébergeables ajoutés dans cette série, enregistrés localement. Chaque image provient du site officiel ou du dépôt GitHub du projet.
+
+### Penpot
+
+![Aperçu officiel — Penpot](assets/screenshots/penpot.webp)
+
+Source : [https://penpot.app](https://penpot.app)
+
+### n8n
+
+![Aperçu officiel — n8n](assets/screenshots/n8n.webp)
+
+Source : [dépôt GitHub n8n-io/n8n](https://github.com/n8n-io/n8n)
+
+### PocketBase
+
+![Aperçu officiel — PocketBase](assets/screenshots/pocketbase.webp)
+
+Source : [https://pocketbase.io](https://pocketbase.io)
+
+### Coolify
+
+![Aperçu officiel — Coolify](assets/screenshots/coolify.webp)
+
+Source : [dépôt GitHub coollabsio/coolify](https://github.com/coollabsio/coolify)
+
 ## Voir aussi
 
 - [Total.js Flow](applications-web-et-extensions.md) — interface de programmation visuelle low-code auto-hébergeable (Node.js), alternative open source à Node-RED.
