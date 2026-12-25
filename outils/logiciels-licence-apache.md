@@ -129,6 +129,8 @@ Passerelle de bureau distant sans client local. Guacamole affiche RDP, VNC ou SS
 
 Cas d'usage clés : accès bastion web, support à distance, lab accessible sans client VPN lourd.
 
+Voir aussi la fiche dans [Réseaux, proxy et serveurs](reseaux-proxy-et-serveurs.md).
+
 ### Apache Arrow
 
 - Site officiel : [https://arrow.apache.org](https://arrow.apache.org)

@@ -13,6 +13,8 @@ Applications installées sur le poste : gestion de fichiers, édition de code, n
 | [VSCodium](https://vscodium.com) | Desktop · Windows, macOS, Linux | MIT | Build communautaire de VS Code sans télémétrie Microsoft |
 | [Zed](https://zed.dev) | Desktop · macOS, Linux, Windows | GPL-3.0 (éditeur) ; Apache-2.0 (`gpui`) | Éditeur de code rapide, collaboration intégrée |
 | [Obsidian](https://obsidian.md) | Desktop · Windows, macOS, Linux | Propriétaire, usage gratuit | Base de notes Markdown locales |
+| [Hyperbox](https://hyperbox.email) | Desktop · Linux, macOS, Windows | GPL-3.0 ou ultérieure | Client e-mail local, rapide et pilotable au clavier |
+| [Mirada](https://github.com/jleiva831/mirada) | Desktop · Linux, macOS expérimental | MIT | Téléprompteur sous la webcam, défilement à la voix |
 | [Bruno](https://www.usebruno.com) | Desktop · Windows, macOS, Linux | MIT | Client API hors ligne, collections en fichiers |
 | [DBeaver](https://dbeaver.io) | Desktop · Windows, macOS, Linux | Apache-2.0 (Community) | Client universel de bases de données |
 | [LocalSend](https://localsend.org) | Desktop et mobile · multiplateforme | Apache-2.0 | Transfert de fichiers sur le réseau local |
@@ -105,9 +107,34 @@ Cas d'usage clés : édition quotidienne de code, revue à plusieurs sur le mêm
 - Licence : logiciel propriétaire, gratuit pour un usage personnel, commercial et associatif ([licence](https://obsidian.md/license))
 - Plateforme : Windows, macOS, Linux, mobile
 
-Application de notes qui stocke les fichiers en Markdown sur le disque local. Les notes restent lisibles hors de l'application, et un graphe relie les pages entre elles.
+Application de prise de notes Markdown locale. Chaque note est un fichier texte sur le disque, lisible hors d'Obsidian. Les liens entre pages forment un graphe de connaissances, et des plugins communautaires ajoutent recherche, tableaux, tâches ou publication.
 
-Cas d'usage clés : base de connaissances personnelle, journal technique, documentation d'équipe versionnable.
+Cas d'usage clés : base de connaissances personnelle, journal technique, documentation d'équipe versionnable, exploration des liens entre notes.
+
+### Hyperbox
+
+- Site officiel : [https://hyperbox.email](https://hyperbox.email)
+- Code source : [https://github.com/daedlock/hyperbox](https://github.com/daedlock/hyperbox)
+- Licence : GPL-3.0 ou ultérieure
+- Plateforme : Linux, macOS, Windows
+
+Client e-mail desktop rapide multiplateforme (Linux, macOS, Windows) avec palette de commandes, raccourcis clavier, recherche locale et support CalDAV.
+
+Hyperbox regroupe plusieurs comptes dans une seule fenêtre. Le courrier reste sur l'ordinateur, la recherche plein texte s'exécute en local, et le calendrier accepte Google, Microsoft 365 et CalDAV. `Ctrl+K` ouvre la palette de commandes.
+
+Cas d'usage clés : lire et chercher son courrier hors ligne, piloter la boîte au clavier, consulter un agenda CalDAV à côté des messages.
+
+### Mirada
+
+- Code source : [https://github.com/jleiva831/mirada](https://github.com/jleiva831/mirada)
+- Licence : MIT
+- Plateforme : Linux ; macOS expérimental depuis les sources
+
+Téléprompteur open source desktop (Linux et macOS) qui s'affiche sous la webcam et fait défiler le texte à la voix localement, sans envoyer l'audio dans le cloud.
+
+Mirada place le script dans une bande collée au bord supérieur de l'écran, sous la caméra. Le texte avance tant que le micro détecte de la voix, et s'arrête pendant les pauses. La détection mesure le volume localement.
+
+Cas d'usage clés : enregistrer une vidéo en gardant le regard vers la caméra, lire un script de démo, présenter sans faire défiler le texte à la main.
 
 ## Transfert, API et bases de données
 

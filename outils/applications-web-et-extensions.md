@@ -1,6 +1,6 @@
 # Applications web et extensions
 
-Applications utilisables dans le navigateur, et extensions qui renforcent la confidentialité, le confort de lecture ou la gestion des mots de passe.
+Applications utilisables dans le navigateur, extensions qui renforcent la confidentialité, le confort de lecture ou la gestion des mots de passe, et services cloud GPU à la demande.
 
 ## Tableau récapitulatif
 
@@ -19,6 +19,7 @@ Applications utilisables dans le navigateur, et extensions qui renforcent la con
 | [DevDocs](https://devdocs.io) | Application web | MPL-2.0 | Documentation d'API hors ligne dans le navigateur |
 | [Transform.tools](https://transform.tools) | Application web | MIT | Conversion entre formats et langages |
 | [Crontab.guru](https://crontab.guru) | Application web | Service web gratuit, code non publié | Explication d'expressions cron |
+| [EcoHash (RTX Pro 6000)](https://ecohash.com/gpu/rtx-pro-6000) | Service cloud GPU | Service commercial | Location de GPU NVIDIA RTX Pro 6000 à la demande |
 
 ## Extensions de navigateur
 
@@ -169,5 +170,20 @@ Cas d'usage clés : générer un type à partir d'un JSON d'API, préparer un sc
 Éditeur qui traduit une expression cron en phrase lisible et affiche les prochaines exécutions. Il aide à vérifier une planification avant de l'écrire dans une crontab.
 
 Cas d'usage clés : relire `*/15 * * * *`, expliquer une planification à un collègue, éviter une erreur de champ cron.
+
+## Services Cloud & GPU
+
+### EcoHash (RTX Pro 6000)
+
+- Page officielle : [https://ecohash.com/gpu/rtx-pro-6000](https://ecohash.com/gpu/rtx-pro-6000)
+- Serveur MCP : [https://mcp.ecohash.com/gpu](https://mcp.ecohash.com/gpu)
+- Licence : service cloud commercial
+- Plateforme : cloud, workspace SSH / JupyterLab, API et MCP
+
+Plateforme Cloud GPU à la demande louant des NVIDIA RTX Pro 6000 (96 Go VRAM Blackwell) facturées à la seconde sans engagement, pour l'inférence LLM, le fine-tuning LoRA/QLoRA, le rendu 3D, les workspaces SSH/JupyterLab et le pilotage via serveur MCP (`https://mcp.ecohash.com/gpu`).
+
+Un workspace donne un accès root, un terminal navigateur, SSH ou JupyterLab. Le stockage persistant se facture à part et survit à l'arrêt de l'instance. Le serveur MCP permet à un agent compatible de consulter la capacité, chiffrer un lancement et gérer l'instance après authentification.
+
+Cas d'usage clés : inférence d'un modèle ouvert, essai LoRA sur une seule carte, rendu 3D, session Jupyter temporaire.
 
 [← Retour à l'index Outils](./README.md)

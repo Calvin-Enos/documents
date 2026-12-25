@@ -1,6 +1,6 @@
 # 🛠️ Outils & Logiciels
 
-Ce domaine est un **répertoire curaté** d'outils réellement utilisés : applications desktop, applications web, extensions de navigateur, outils réseau / serveur, outils de sécurité, et logiciels publiés sous licence Apache 2.0.
+Ce domaine est un **répertoire curaté** d'outils réellement utilisés : applications desktop, applications web, extensions de navigateur, outils réseau / serveur, auto-hébergement et homelab, outils de sécurité, et logiciels publiés sous licence Apache 2.0.
 
 Chaque fiche indique le **lien officiel**, la plateforme, la licence et une description en français. Téléchargez toujours depuis le site officiel ou le dépôt GitHub du projet.
 
@@ -9,8 +9,9 @@ Chaque fiche indique le **lien officiel**, la plateforme, la licence et une desc
 | Catégorie | Contenu |
 | --- | --- |
 | [Applications desktop](applications-desktop.md) | Fichiers, éditeurs, productivité, transfert, bases de données, multimédia et sécurité locale |
-| [Applications web et extensions](applications-web-et-extensions.md) | Outils en ligne, clients API, documentation et extensions de navigateur |
+| [Applications web et extensions](applications-web-et-extensions.md) | Outils en ligne, clients API, documentation, extensions et cloud GPU |
 | [Réseaux, proxy et serveurs](reseaux-proxy-et-serveurs.md) | VPN mesh, reverse proxy, DNS, capture et supervision |
+| [Auto-hébergement et homelab](auto-hebergement-et-homelab.md) | Documents, photos, médias, PDF, caméras, e-mail et déploiement |
 | [Sécurité et pentest](securite-et-pentest.md) | Audit défensif, scan autorisé, secrets et durcissement |
 | [Logiciels sous licence Apache](logiciels-licence-apache.md) | Licence Apache 2.0, projets ASF et grands outils Apache-2.0 |
 
@@ -32,8 +33,9 @@ Sous le tableau, chaque fiche reprend le lien officiel, une description claire, 
 1. Équipez le poste avec les [applications desktop](applications-desktop.md).
 2. Ajoutez les [applications web et extensions](applications-web-et-extensions.md) utiles au quotidien.
 3. Pour l'infrastructure, consultez [réseaux, proxy et serveurs](reseaux-proxy-et-serveurs.md).
-4. Pour un audit **autorisé**, ouvrez [sécurité et pentest](securite-et-pentest.md).
-5. Pour choisir des briques réutilisables, parcourez les [logiciels sous licence Apache](logiciels-licence-apache.md).
+4. Pour héberger vos services, ouvrez [auto-hébergement et homelab](auto-hebergement-et-homelab.md).
+5. Pour un audit **autorisé**, ouvrez [sécurité et pentest](securite-et-pentest.md).
+6. Pour choisir des briques réutilisables, parcourez les [logiciels sous licence Apache](logiciels-licence-apache.md).
 
 ## ⚖️ Cadre d'usage
 
