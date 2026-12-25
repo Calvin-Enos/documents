@@ -46,6 +46,10 @@ Les projets ci-dessous ont été vérifiés comme publiés sous **Apache-2.0**. 
 | [Android Open Source Project](https://source.android.com) | Système · mobile | Apache-2.0 (AOSP) | Sources ouvertes d'Android |
 | [Helm](https://helm.sh) | CLI · Kubernetes | Apache-2.0 | Gestionnaire de paquets Kubernetes |
 | [etcd](https://etcd.io) | Base clé-valeur · cluster | Apache-2.0 | Stockage distribué de configuration |
+| [Dexie.js](https://dexie.org) | Bibliothèque · Web, mobile, desktop | Apache-2.0 | Wrapper IndexedDB offline-first |
+| [RxDB](https://rxdb.info) | Bibliothèque · JavaScript | Apache-2.0 (cœur) | Base locale offline-first réactive |
+| [Playwright](https://playwright.dev) | Framework · multi-navigateurs | Apache-2.0 | Tests end-to-end Chromium, Firefox et WebKit |
+| [Coolify](https://coolify.io) | PaaS · auto-hébergé | Apache-2.0 | Déploiement d'applications sur vos serveurs |
 
 ## Projets de l'Apache Software Foundation
 
@@ -251,5 +255,81 @@ Cas d'usage clés : déployer une stack reproductible, paramétrer un chart par 
 Base clé-valeur distribuée, fortement cohérente. Kubernetes s'en sert comme magasin de configuration et d'état du cluster.
 
 Cas d'usage clés : stockage de configuration distribuée, coordination de services, backend d'état d'un orchestrateur.
+
+### Dexie.js
+
+- Site officiel : [https://dexie.org](https://dexie.org)
+- Code source : [https://github.com/dexie/Dexie.js](https://github.com/dexie/Dexie.js)
+- Licence : Apache-2.0
+
+Wrapper JavaScript/TypeScript minimaliste pour IndexedDB. Dexie simplifie le stockage local offline-first dans le navigateur, avec des requêtes Promise et une compatibilité React, Vue, Angular et Svelte. Dexie Cloud, proposé à part, ajoute synchronisation temps réel et authentification.
+
+Cas d'usage clés : application hors ligne, cache local d'une PWA, stockage structuré dans le navigateur.
+
+Voir aussi la fiche dans [Applications web et extensions](applications-web-et-extensions.md).
+
+### RxDB
+
+- Site officiel : [https://rxdb.info](https://rxdb.info)
+- Code source : [https://github.com/pubkey/rxdb](https://github.com/pubkey/rxdb)
+- Licence : Apache-2.0 pour le cœur open source ; les plugins Premium sont sous licence commerciale
+
+Base de données locale offline-first réactive pour JavaScript. Le cœur Apache-2.0 couvre les schémas, les requêtes, la réplication et des stockages par défaut. Certains stockages de production et plugins avancés font partie de l'offre Premium.
+
+Cas d'usage clés : application locale-first, synchronisation hors ligne, liste réactive.
+
+Voir aussi la fiche dans [Applications web et extensions](applications-web-et-extensions.md).
+
+### Playwright
+
+- Site officiel : [https://playwright.dev](https://playwright.dev)
+- Code source : [https://github.com/microsoft/playwright](https://github.com/microsoft/playwright)
+- Licence : Apache-2.0
+
+Framework de tests end-to-end maintenu par Microsoft. Playwright pilote Chromium, Firefox et WebKit avec une seule API, et produit traces, captures et vidéos pour diagnostiquer un échec.
+
+Cas d'usage clés : parcours de connexion, non-régression d'interface, test multi-navigateurs en CI.
+
+Voir aussi la fiche dans [Applications web et extensions](applications-web-et-extensions.md).
+
+### Coolify
+
+- Site officiel : [https://coolify.io](https://coolify.io)
+- Code source : [https://github.com/coollabsio/coolify](https://github.com/coollabsio/coolify)
+- Licence : Apache-2.0
+
+PaaS open source auto-hébergeable. Coolify déploie sites, applications, bases et services en un clic sur vos serveurs, comme alternative à Vercel, Heroku ou Netlify.
+
+Cas d'usage clés : déployer depuis Git, héberger une petite stack sur un VPS, garder le contrôle de l'infrastructure.
+
+Voir aussi la fiche dans [Auto-hébergement et homelab](auto-hebergement-et-homelab.md).
+
+## Aperçus officiels
+
+Visuels officiels des outils Apache-2.0 ajoutés dans cette série, enregistrés localement. Chaque image provient du site officiel ou du dépôt GitHub du projet.
+
+### Dexie.js
+
+![Aperçu officiel — Dexie.js](assets/screenshots/dexie.webp)
+
+Source : [https://dexie.org](https://dexie.org)
+
+### RxDB
+
+![Aperçu officiel — RxDB](assets/screenshots/rxdb.webp)
+
+Source : [https://rxdb.info](https://rxdb.info)
+
+### Playwright
+
+![Aperçu officiel — Playwright](assets/screenshots/playwright.webp)
+
+Source : [documentation officielle Playwright](https://playwright.dev/docs/intro)
+
+### Coolify
+
+![Aperçu officiel — Coolify](assets/screenshots/coolify.webp)
+
+Source : [dépôt GitHub coollabsio/coolify](https://github.com/coollabsio/coolify)
 
 [← Retour à l'index Outils](./README.md)

@@ -1,6 +1,6 @@
 # Auto-hébergement et homelab
 
-Applications et outils à faire tourner sur son propre serveur, un NAS ou un lab : documents, photos, médias, PDF, caméras, e-mail et déploiement de conteneurs.
+Applications et outils à faire tourner sur son propre serveur, un NAS ou un lab : documents, photos, médias, PDF, design, automatisation, backends, caméras, e-mail et déploiement de conteneurs.
 
 Les données restent sur l'infrastructure que vous administrez. Vérifiez les sauvegardes, les mises à jour et l'exposition réseau avant d'ouvrir un service hors du réseau local.
 
@@ -13,10 +13,14 @@ Les données restent sur l'infrastructure que vous administrez. Vérifiez les sa
 | [Jellyfin](https://jellyfin.org) | Auto-hébergé · serveur multimédia | GPL-2.0 | Films, séries, musique et TV depuis votre serveur |
 | [Wallos](https://wallosapp.com) | Application web auto-hébergée | GPL-3.0 | Suivi des abonnements et dépenses récurrentes |
 | [Stirling PDF](https://www.stirlingpdf.com) | Auto-hébergé et desktop | MIT (cœur open source) | Suite d'outils PDF sur votre infrastructure |
+| [Penpot](https://penpot.app) | Application web auto-hébergée | MPL-2.0 | Design UI/UX et prototypage, alternative à Figma |
+| [n8n](https://n8n.io) | Auto-hébergé · workflows et agents IA | Sustainable Use License (fair-code) | Automatisation visuelle de workflows |
+| [PocketBase](https://pocketbase.io) | Backend · binaire unique | MIT | SQLite temps réel, authentification et fichiers |
 | [Frigate NVR](https://frigate.video) | Auto-hébergé · NVR | MIT | Enregistreur de caméras IP avec détection locale |
 | [Postal](https://docs.postalserver.io) | Auto-hébergé · serveur mail | MIT | Livraison d'e-mails transactionnels |
 | [Dockge](https://github.com/louislam/dockge) | Interface web auto-hébergée | MIT | Gestion des stacks Docker Compose |
 | [Dokku](https://dokku.com) | PaaS · serveur Linux | MIT | Déployer une application par `git push` |
+| [Coolify](https://coolify.io) | PaaS · auto-hébergé | Apache-2.0 | Alternative à Vercel, Heroku et Netlify |
 | [Portainer](https://www.portainer.io) | Interface web · Docker, Swarm, Kubernetes | Zlib (Community Edition) | Console de gestion des conteneurs |
 | [Kamal](https://kamal-deploy.org) | CLI · déploiement SSH | MIT | Déploiement Docker sans interruption |
 | [Komodo](https://komo.do) | Plateforme auto-hébergée | GPL-3.0 | Build, déploiement et gestion multi-serveurs |
@@ -88,6 +92,45 @@ Stirling traite les documents sur la machine ou le serveur que vous contrôlez. 
 
 Cas d'usage clés : fusionner des pièces jointes, océriser un scan, caviarder des données personnelles, compresser un PDF avant envoi.
 
+## Design, automatisation et backends
+
+### Penpot
+
+- Site officiel : [https://penpot.app](https://penpot.app)
+- Code source : [https://github.com/penpot/penpot](https://github.com/penpot/penpot)
+- Licence : MPL-2.0
+- Plateforme : application web auto-hébergée, ou service en ligne du projet
+
+Outil de design UI/UX et de prototypage open source, basé sur les standards web, alternative à Figma. Une instance auto-hébergée garde les maquettes, les composants et les prototypes sur votre infrastructure.
+
+Cas d'usage clés : maquette d'écran interne, système de design d'équipe, prototype cliquable, revue de parcours sans envoyer les fichiers à un service tiers.
+
+Voir aussi la fiche dans [Applications web et extensions](applications-web-et-extensions.md).
+
+### n8n
+
+- Site officiel : [https://n8n.io](https://n8n.io)
+- Code source : [https://github.com/n8n-io/n8n](https://github.com/n8n-io/n8n)
+- Licence : [Sustainable Use License](https://docs.n8n.io/n8n-community-license) (fair-code) pour l'édition Community auto-hébergée ; les fichiers `.ee` relèvent de la licence Enterprise. n8n Cloud a ses propres conditions
+- Plateforme : serveur auto-hébergé, interface web ; offre cloud également proposée
+
+Plateforme visuelle d'automatisation de workflows et d'agents IA, auto-hébergeable. n8n relie des services, enchaîne des étapes, et peut exécuter du code lorsque le nœud visuel ne suffit pas.
+
+La licence Community autorise l'usage interne ou personnel. Héberger n8n pour que des clients construisent eux-mêmes leurs workflows demande un accord commercial.
+
+Cas d'usage clés : synchroniser deux outils internes, déclencher une alerte, orchestrer un agent IA, automatiser un traitement récurrent sur votre serveur.
+
+### PocketBase
+
+- Site officiel : [https://pocketbase.io](https://pocketbase.io)
+- Code source : [https://github.com/pocketbase/pocketbase](https://github.com/pocketbase/pocketbase)
+- Licence : MIT
+- Plateforme : binaire unique, Linux, macOS, Windows
+
+Backend open source tout-en-un dans un seul binaire (SQLite temps réel, authentification, stockage de fichiers). PocketBase expose une API, un tableau d'administration, et des abonnements temps réel, sans empiler plusieurs services.
+
+Cas d'usage clés : backend d'un prototype, petite application interne, authentification et fichiers pour un outil de lab, API temps réel légère.
+
 ## Caméras et e-mail
 
 ### Frigate NVR
@@ -146,6 +189,19 @@ Dokku construit l'application, souvent avec des buildpacks compatibles Heroku, p
 
 Cas d'usage clés : publier une petite application web, héberger un service personnel, retrouver un flux de déploiement simple sur un VPS.
 
+### Coolify
+
+- Site officiel : [https://coolify.io](https://coolify.io)
+- Code source : [https://github.com/coollabsio/coolify](https://github.com/coollabsio/coolify)
+- Licence : Apache-2.0
+- Plateforme : PaaS auto-hébergé, serveur Linux
+
+PaaS open source auto-hébergeable, alternative à Vercel, Heroku et Netlify, complémentaire de Dokku et Kamal. Coolify déploie des sites, des applications et des services depuis une interface web, sur vos propres serveurs.
+
+Cas d'usage clés : publier une application depuis Git, héberger une base et un front sur le même VPS, remplacer une plateforme managée pour un lab ou une petite équipe.
+
+La fiche et le contexte de licence figurent aussi dans [Logiciels sous licence Apache](logiciels-licence-apache.md).
+
 ### Portainer
 
 - Site officiel : [https://www.portainer.io](https://www.portainer.io)
@@ -184,5 +240,37 @@ Plateforme auto-hébergée de build, déploiement et gestion de stacks/conteneur
 Komodo relie plusieurs machines, construit des images depuis Git, déploie des stacks et ouvre un terminal dans le navigateur. Les ressources peuvent aussi être décrites dans un dépôt.
 
 Cas d'usage clés : superviser plusieurs serveurs de lab, déployer une stack Compose, ouvrir un shell de conteneur, versionner la configuration.
+
+## Aperçus officiels
+
+Visuels officiels des outils auto-hébergeables ajoutés dans cette série, enregistrés localement. Chaque image provient du site officiel ou du dépôt GitHub du projet.
+
+### Penpot
+
+![Aperçu officiel — Penpot](assets/screenshots/penpot.webp)
+
+Source : [https://penpot.app](https://penpot.app)
+
+### n8n
+
+![Aperçu officiel — n8n](assets/screenshots/n8n.webp)
+
+Source : [dépôt GitHub n8n-io/n8n](https://github.com/n8n-io/n8n)
+
+### PocketBase
+
+![Aperçu officiel — PocketBase](assets/screenshots/pocketbase.webp)
+
+Source : [https://pocketbase.io](https://pocketbase.io)
+
+### Coolify
+
+![Aperçu officiel — Coolify](assets/screenshots/coolify.webp)
+
+Source : [dépôt GitHub coollabsio/coolify](https://github.com/coollabsio/coolify)
+
+## Voir aussi
+
+- [Total.js Flow](applications-web-et-extensions.md) — interface de programmation visuelle low-code auto-hébergeable (Node.js), alternative open source à Node-RED.
 
 [← Retour à l'index Outils](./README.md)
