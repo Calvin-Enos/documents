@@ -1,6 +1,6 @@
 # Applications web et extensions
 
-Applications utilisables dans le navigateur, extensions qui renforcent la confidentialité, le confort de lecture ou la gestion des mots de passe, outils de présentation, canvas, tours guidés, bibliothèques JavaScript, flux visuels, design, tests, et services cloud GPU à la demande.
+Applications utilisables dans le navigateur, extensions qui renforcent la confidentialité, le confort de lecture ou la gestion des mots de passe, outils de présentation, canvas, tours guidés, bibliothèques JavaScript, flux visuels, design, tests, agents IA, et services cloud GPU à la demande.
 
 ## Tableau récapitulatif
 
@@ -16,6 +16,9 @@ Applications utilisables dans le navigateur, extensions qui renforcent la confid
 | [Mermaid](https://mermaid.js.org) | Bibliothèque · JavaScript | MIT | Diagrammes générés depuis du texte |
 | [Cytoscape.js](https://js.cytoscape.org) | Bibliothèque · JavaScript | MIT | Visualisation et analyse de graphes |
 | [Prezi](https://prezi.com) | Application web · Windows, macOS, mobile | Propriétaire (Freemium) | Présentations interactives et participation en direct |
+| [OpenBot](https://open.bot/) | Plateforme d'agents · web, desktop, mobile | MIT | Collègues IA avec gouvernance et approbation humaine |
+| [Paperclip](https://paperclip.ing/) | Application auto-hébergée · Node.js | MIT | Organisation d'agents IA comme une entreprise |
+| [Rakazo](https://rakazo.com/) | Web, desktop et mobile · auto-hébergé ou cloud | Apache-2.0 | Équipe de bots avec mémoire, connecteurs et modèles locaux |
 | [Driver.js](https://driverjs.com) | Bibliothèque · JavaScript | MIT | Visites guidées et mise en avant d'éléments UI |
 | [Shepherd.js](https://shepherdjs.dev) | Bibliothèque · JavaScript | AGPL-3.0 ou licence commerciale | Visites guidées interactives pour applications web |
 | [Total.js Flow](https://www.totaljs.com/flow/) | Web / Node.js · auto-hébergeable | MIT | Programmation visuelle low-code, alternative à Node-RED |
@@ -161,6 +164,51 @@ Plateforme de présentations interactives (canvas zoomable, import PowerPoint/Go
 Prezi permet de partir d'un support existant ou d'une description, d'animer la salle avec des activités live, puis de laisser un lien que le public peut revoir ensuite.
 
 Cas d'usage clés : cours interactif, formation avec quiz en direct, présentation à partir d'un PowerPoint existant, partage asynchrone après la session.
+
+## Agents IA
+
+### OpenBot
+
+- Site officiel : [https://open.bot/](https://open.bot/)
+- Code source : [https://github.com/CopilotKit/OpenBot](https://github.com/CopilotKit/OpenBot)
+- Licence : MIT
+- Plateforme : web, desktop et mobile ; cloud ou auto-hébergé (Docker / Helm)
+
+Plateforme CopilotKit de « collègues IA ». On leur confie une tâche, on suit l'avancement et on valide les actions, avec choix du modèle, connexion d'agents via AG-UI, connexion d'apps via MCP, permissions et piste d'audit.
+
+OpenBot s'utilise dans le navigateur, sur desktop ou mobile. Vous pouvez partir du cloud du projet ou héberger l'instance. Chaque collègue IA reçoit les outils autorisés ; certaines actions demandent une approbation humaine, et le journal d'activité conserve qui a validé ou refusé.
+
+Usage principal : déléguer du travail d'équipe à des agents avec gouvernance et approbation humaine.
+
+Cas d'usage clés : confier une recherche ou un brouillon, brancher un agent déjà écrit, limiter les outils d'un bot, relire la piste d'audit.
+
+Voir aussi la mention dans [Auto-hébergement et homelab](auto-hebergement-et-homelab.md).
+
+### Paperclip
+
+- Site officiel : [https://paperclip.ing/](https://paperclip.ing/)
+- Code source : [https://github.com/paperclipai/paperclip](https://github.com/paperclipai/paperclip)
+- Licence : MIT
+- Plateforme : application auto-hébergée (Node.js local ou déploiement distant)
+
+Application open source qui organise des agents IA existants comme une entreprise : organigramme, objectifs, tickets, budgets mensuels, heartbeats et gouvernance.
+
+Usage principal : piloter une équipe d'agents vers un objectif avec budgets et contrôle.
+
+La fiche complète figure dans [Auto-hébergement et homelab](auto-hebergement-et-homelab.md).
+
+### Rakazo
+
+- Site officiel : [https://rakazo.com/](https://rakazo.com/)
+- Code source : [https://github.com/elie222/rakazo](https://github.com/elie222/rakazo)
+- Licence : Apache-2.0
+- Plateforme : web, desktop (macOS, Windows, Linux) et mobile ; auto-hébergé ou cloud
+
+Alternative open source à Grok Bot (Inbox Zero Inc). Rakazo fait tourner une équipe de bots avec mémoire, ordinateur et navigateur dédiés, connecteurs (Gmail, GitHub, Notion, MCP), déclencheurs et modèles locaux.
+
+Usage principal : déléguer des tâches métier récurrentes à des bots que l'on possède et peut héberger soi-même.
+
+La fiche complète figure dans [Applications desktop](applications-desktop.md). Voir aussi [Logiciels sous licence Apache](logiciels-licence-apache.md).
 
 ## Tours guidés
 
@@ -609,5 +657,23 @@ Source : [https://storybook.js.org](https://storybook.js.org)
 ![Aperçu officiel — Playwright](assets/screenshots/playwright.webp)
 
 Source : [documentation officielle Playwright](https://playwright.dev/docs/intro)
+
+### OpenBot
+
+![Aperçu officiel — OpenBot](assets/screenshots/openbot.webp)
+
+Source : [https://open.bot/](https://open.bot/)
+
+### Paperclip
+
+![Aperçu officiel — Paperclip](assets/screenshots/paperclip.webp)
+
+Source : [https://paperclip.ing/](https://paperclip.ing/)
+
+### Rakazo
+
+![Aperçu officiel — Rakazo](assets/screenshots/rakazo.webp)
+
+Source : [https://rakazo.com/](https://rakazo.com/)
 
 [← Retour à l'index Outils](./README.md)

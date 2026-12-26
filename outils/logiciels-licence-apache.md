@@ -50,6 +50,9 @@ Les projets ci-dessous ont été vérifiés comme publiés sous **Apache-2.0**. 
 | [RxDB](https://rxdb.info) | Bibliothèque · JavaScript | Apache-2.0 (cœur) | Base locale offline-first réactive |
 | [Playwright](https://playwright.dev) | Framework · multi-navigateurs | Apache-2.0 | Tests end-to-end Chromium, Firefox et WebKit |
 | [Coolify](https://coolify.io) | PaaS · auto-hébergé | Apache-2.0 | Déploiement d'applications sur vos serveurs |
+| [Databasus](https://databasus.com/) | Application web auto-hébergée · Docker / Kubernetes | Apache-2.0 | Sauvegarde PostgreSQL, PITR et vérification des restaurations |
+| [MausBot](https://mausbot.com/) | Desktop · macOS, Windows, Linux ; mobile compagnon | Apache-2.0 | Équipe de bots open source, alternative à Grok Bot |
+| [Rakazo](https://rakazo.com/) | Web, desktop et mobile · auto-hébergé ou cloud | Apache-2.0 | Équipe de bots avec mémoire, connecteurs et modèles locaux |
 
 ## Projets de l'Apache Software Foundation
 
@@ -304,6 +307,48 @@ Cas d'usage clés : déployer depuis Git, héberger une petite stack sur un VPS,
 
 Voir aussi la fiche dans [Auto-hébergement et homelab](auto-hebergement-et-homelab.md).
 
+### Databasus
+
+- Site officiel : [https://databasus.com/](https://databasus.com/)
+- Code source : [https://github.com/databasus/databasus](https://github.com/databasus/databasus)
+- Licence : Apache-2.0
+
+Outil auto-hébergé de sauvegarde de bases, centré sur PostgreSQL, avec aussi MySQL, MariaDB, MongoDB et SQLite. Databasus planifie les sauvegardes, les envoie vers S3, Azure ou FTP, notifie l'équipe, permet une récupération ponctuelle (PITR) et vérifie les restaurations.
+
+Usage principal : automatiser et vérifier des sauvegardes PostgreSQL.
+
+Cas d'usage clés : sauvegarde planifiée, alerte en cas d'échec, restauration à un instant donné.
+
+Voir aussi la fiche dans [Auto-hébergement et homelab](auto-hebergement-et-homelab.md).
+
+### MausBot
+
+- Site officiel : [https://mausbot.com/](https://mausbot.com/)
+- Code source : [https://github.com/milind-soni/OpenMausBot](https://github.com/milind-soni/OpenMausBot)
+- Licence : Apache-2.0
+
+Alternative open source à Grok Bot. MausBot fait tourner une équipe de bots en parallèle sur macOS, Windows ou Linux, avec applications mobiles compagnon et cloud optionnel. Certaines actions attendent une validation humaine.
+
+Usage principal : confier des tâches récurrentes à plusieurs bots sur sa machine.
+
+Cas d'usage clés : boîte mail, relances, support, factures.
+
+Voir aussi la fiche dans [Applications desktop](applications-desktop.md).
+
+### Rakazo
+
+- Site officiel : [https://rakazo.com/](https://rakazo.com/)
+- Code source : [https://github.com/elie222/rakazo](https://github.com/elie222/rakazo)
+- Licence : Apache-2.0
+
+Alternative open source à Grok Bot, publiée par Inbox Zero Inc. Rakazo fait tourner une équipe de bots avec mémoire, ordinateur dédié, connecteurs (Gmail, GitHub, Notion, MCP), déclencheurs et modèles locaux (Ollama, LM Studio). L'outil s'utilise en web, desktop ou mobile, auto-hébergé ou via le cloud du projet.
+
+Usage principal : déléguer des tâches métier récurrentes à des bots que l'on possède et peut héberger soi-même.
+
+Cas d'usage clés : tâches métier récurrentes, modèles locaux, hébergement de l'équipe de bots.
+
+Voir aussi les fiches dans [Applications desktop](applications-desktop.md) et [Applications web et extensions](applications-web-et-extensions.md).
+
 ## Aperçus officiels
 
 Visuels officiels des outils Apache-2.0 ajoutés dans cette série, enregistrés localement. Chaque image provient du site officiel ou du dépôt GitHub du projet.
@@ -331,5 +376,23 @@ Source : [documentation officielle Playwright](https://playwright.dev/docs/intro
 ![Aperçu officiel — Coolify](assets/screenshots/coolify.webp)
 
 Source : [dépôt GitHub coollabsio/coolify](https://github.com/coollabsio/coolify)
+
+### Databasus
+
+![Aperçu officiel — Databasus](assets/screenshots/databasus.webp)
+
+Source : [https://databasus.com/](https://databasus.com/)
+
+### MausBot
+
+![Aperçu officiel — MausBot](assets/screenshots/mausbot.webp)
+
+Source : [https://mausbot.com/](https://mausbot.com/)
+
+### Rakazo
+
+![Aperçu officiel — Rakazo](assets/screenshots/rakazo.webp)
+
+Source : [https://rakazo.com/](https://rakazo.com/)
 
 [← Retour à l'index Outils](./README.md)

@@ -1,6 +1,6 @@
 # Auto-hébergement et homelab
 
-Applications et outils à faire tourner sur son propre serveur, un NAS ou un lab : documents, photos, médias, PDF, design, automatisation, backends, caméras, e-mail et déploiement de conteneurs.
+Applications et outils à faire tourner sur son propre serveur, un NAS ou un lab : documents, wiki, photos, médias, PDF, design, automatisation, backends, sauvegardes, agents IA, caméras, e-mail et déploiement de conteneurs.
 
 Les données restent sur l'infrastructure que vous administrez. Vérifiez les sauvegardes, les mises à jour et l'exposition réseau avant d'ouvrir un service hors du réseau local.
 
@@ -9,6 +9,7 @@ Les données restent sur l'infrastructure que vous administrez. Vérifiez les sa
 | Outil | Type / Plateforme | Licence | Rôle |
 | --- | --- | --- | --- |
 | [Papra](https://papra.app) | Auto-hébergé · Docker | AGPL-3.0 | Archivage et gestion documentaire |
+| [Docmost](https://docmost.com/) | Application web auto-hébergée | AGPL-3.0 (cœur) ; Enterprise sous licence dédiée | Wiki collaboratif, alternative à Confluence et Notion |
 | [Immich](https://immich.app) | Auto-hébergé · serveur et mobile | AGPL-3.0 | Photos et vidéos, alternative à Google Photos |
 | [Jellyfin](https://jellyfin.org) | Auto-hébergé · serveur multimédia | GPL-2.0 | Films, séries, musique et TV depuis votre serveur |
 | [Wallos](https://wallosapp.com) | Application web auto-hébergée | GPL-3.0 | Suivi des abonnements et dépenses récurrentes |
@@ -16,6 +17,11 @@ Les données restent sur l'infrastructure que vous administrez. Vérifiez les sa
 | [Penpot](https://penpot.app) | Application web auto-hébergée | MPL-2.0 | Design UI/UX et prototypage, alternative à Figma |
 | [n8n](https://n8n.io) | Auto-hébergé · workflows et agents IA | Sustainable Use License (fair-code) | Automatisation visuelle de workflows |
 | [PocketBase](https://pocketbase.io) | Backend · binaire unique | MIT | SQLite temps réel, authentification et fichiers |
+| [Databasus](https://databasus.com/) | Application web auto-hébergée · Docker / Kubernetes | Apache-2.0 | Sauvegarde PostgreSQL, PITR et vérification des restaurations |
+| [Paperclip](https://paperclip.ing/) | Application auto-hébergée · Node.js | MIT | Organisation d'agents IA comme une entreprise |
+| [OpenBot](https://open.bot/) | Plateforme d'agents · cloud ou auto-hébergée | MIT | Collègues IA avec gouvernance et approbation humaine |
+| [tirreno](https://www.tirreno.com/) | Application web auto-hébergée · Docker | AGPL-3.0 | Sécurité applicative et scores de risque |
+| [AliasVault](https://www.aliasvault.com/) | Web, extension et mobile · cloud ou auto-hébergé | AGPL-3.0 | Coffre de mots de passe et alias e-mail |
 | [Frigate NVR](https://frigate.video) | Auto-hébergé · NVR | MIT | Enregistreur de caméras IP avec détection locale |
 | [Postal](https://docs.postalserver.io) | Auto-hébergé · serveur mail | MIT | Livraison d'e-mails transactionnels |
 | [Dockge](https://github.com/louislam/dockge) | Interface web auto-hébergée | MIT | Gestion des stacks Docker Compose |
@@ -39,6 +45,21 @@ Plateforme minimaliste auto-hébergée d'archivage et gestion documentaire (OCR,
 Papra centralise les fichiers, extrait le texte pour la recherche, et permet d'organiser les documents par organisation et par tags. Un dossier surveillé et une adresse e-mail dédiée importent automatiquement les nouveaux fichiers.
 
 Cas d'usage clés : archiver factures et contrats, retrouver un PDF scanné, alimenter l'archive depuis un scanner ou une boîte mail.
+
+### Docmost
+
+- Site officiel : [https://docmost.com/](https://docmost.com/)
+- Code source : [https://github.com/docmost/docmost](https://github.com/docmost/docmost)
+- Licence : AGPL-3.0 pour le cœur open source ; les fonctions Enterprise sont sous licence dédiée
+- Plateforme : application web auto-hébergée
+
+Wiki collaboratif auto-hébergé, alternative à Confluence et Notion. Docmost propose l'édition en temps réel, des espaces d'équipe, des permissions, des diagrammes (Draw.io, Excalidraw, Mermaid), un assistant IA auto-hébergé et un serveur MCP.
+
+Le site officiel présente l'assistant IA et le MCP comme une suite que l'on contrôle, avec modèles locaux ou cloud. Le dépôt GitHub range l'IA, le MCP, le SSO et plusieurs intégrations parmi les éditions payantes. Le cœur AGPL-3.0 couvre le wiki, les espaces et les permissions.
+
+Usage principal : base de connaissances d'équipe hébergée sur ses propres serveurs.
+
+Cas d'usage clés : documentation interne, migration depuis Confluence ou Notion, espaces par équipe, diagrammes dans les pages.
 
 ### Immich
 
@@ -130,6 +151,81 @@ Cas d'usage clés : synchroniser deux outils internes, déclencher une alerte, o
 Backend open source tout-en-un dans un seul binaire (SQLite temps réel, authentification, stockage de fichiers). PocketBase expose une API, un tableau d'administration, et des abonnements temps réel, sans empiler plusieurs services.
 
 Cas d'usage clés : backend d'un prototype, petite application interne, authentification et fichiers pour un outil de lab, API temps réel légère.
+
+## Sauvegardes, agents et coffres
+
+### Databasus
+
+- Site officiel : [https://databasus.com/](https://databasus.com/)
+- Code source : [https://github.com/databasus/databasus](https://github.com/databasus/databasus)
+- Licence : Apache-2.0
+- Plateforme : application web auto-hébergée (Docker / Kubernetes)
+
+Outil auto-hébergé de sauvegarde de bases de données, centré sur PostgreSQL. Databasus prend aussi en charge MySQL, MariaDB, MongoDB et SQLite, avec planification, stockage S3, Azure ou FTP, notifications, récupération ponctuelle (PITR) et vérification des restaurations.
+
+L'interface planifie les sauvegardes, suit la santé de la base et peut restaurer une copie dans un conteneur jetable pour confirmer qu'elle est utilisable. Les sauvegardes physiques, incrémentales et WAL s'appuient sur le mécanisme natif de PostgreSQL 17 et versions suivantes.
+
+Usage principal : automatiser et vérifier des sauvegardes PostgreSQL.
+
+Cas d'usage clés : sauvegarde planifiée vers S3, alerte en cas d'échec, restauration à un instant donné, contrôle qu'une archive se restaure vraiment.
+
+La fiche et le contexte de licence figurent aussi dans [Logiciels sous licence Apache](logiciels-licence-apache.md).
+
+### Paperclip
+
+- Site officiel : [https://paperclip.ing/](https://paperclip.ing/)
+- Code source : [https://github.com/paperclipai/paperclip](https://github.com/paperclipai/paperclip)
+- Licence : MIT
+- Plateforme : application auto-hébergée (Node.js en local, ou déploiement distant)
+
+Application open source qui organise des agents IA existants (Claude Code, Codex, OpenClaw, scripts, webhooks) comme une entreprise : organigramme, objectifs, tickets, budgets mensuels par agent, heartbeats et gouvernance (approbation, pause, arrêt).
+
+Paperclip n'installe pas d'agent tout seul. Vous branchez les agents déjà utilisés, vous fixez un objectif, puis vous suivez tickets, coûts et validations depuis le tableau de bord. En local, un processus Node.js prépare une base embarquée ; un déploiement distant reste possible.
+
+Usage principal : piloter une équipe d'agents vers un objectif avec budgets et contrôle.
+
+Cas d'usage clés : répartir le travail entre plusieurs agents, plafonner le coût mensuel, approuver une embauche d'agent, mettre en pause un agent trop autonome.
+
+Voir aussi la mention dans [Applications web et extensions](applications-web-et-extensions.md).
+
+### OpenBot
+
+- Site officiel : [https://open.bot/](https://open.bot/)
+- Code source : [https://github.com/CopilotKit/OpenBot](https://github.com/CopilotKit/OpenBot)
+- Licence : MIT
+- Plateforme : web, desktop et mobile ; cloud ou auto-hébergé (Docker / Helm)
+
+Plateforme CopilotKit de « collègues IA ». On leur confie une tâche, on suit l'avancement et on valide les actions, avec choix du modèle, connexion d'agents via AG-UI, connexion d'apps via MCP, permissions et piste d'audit.
+
+Usage principal : déléguer du travail d'équipe à des agents avec gouvernance et approbation humaine.
+
+La fiche complète figure dans [Applications web et extensions](applications-web-et-extensions.md).
+
+### tirreno
+
+- Site officiel : [https://www.tirreno.com/](https://www.tirreno.com/)
+- Code source : [https://github.com/tirrenotechnologies/tirreno](https://github.com/tirrenotechnologies/tirreno)
+- Licence : AGPL-3.0
+- Plateforme : application web auto-hébergée (Docker)
+
+Cadre de sécurité applicative auto-hébergé. tirreno reçoit les événements d'une application, calcule des scores de risque et aide à détecter fraudes, prises de contrôle de compte et abus de logique métier.
+
+Usage principal : surveiller le comportement à l'intérieur de sa propre application.
+
+La fiche complète figure dans [Sécurité et pentest](securite-et-pentest.md).
+
+### AliasVault
+
+- Site officiel : [https://www.aliasvault.com/](https://www.aliasvault.com/)
+- Code source : [https://github.com/aliasvault/aliasvault](https://github.com/aliasvault/aliasvault)
+- Licence : AGPL-3.0
+- Plateforme : application web, extension navigateur, applications mobiles ; cloud ou auto-hébergé
+
+Gestionnaire de mots de passe et passkeys chiffré de bout en bout, avec serveur mail intégré pour un alias e-mail unique par site. L'instance peut tourner sur votre serveur.
+
+Usage principal : séparer identité, mot de passe et alias e-mail sur chaque site.
+
+La fiche complète figure dans [Sécurité et pentest](securite-et-pentest.md).
 
 ## Caméras et e-mail
 
@@ -268,6 +364,42 @@ Source : [https://pocketbase.io](https://pocketbase.io)
 ![Aperçu officiel — Coolify](assets/screenshots/coolify.webp)
 
 Source : [dépôt GitHub coollabsio/coolify](https://github.com/coollabsio/coolify)
+
+### Docmost
+
+![Aperçu officiel — Docmost](assets/screenshots/docmost.webp)
+
+Source : [https://docmost.com/](https://docmost.com/)
+
+### Databasus
+
+![Aperçu officiel — Databasus](assets/screenshots/databasus.webp)
+
+Source : [https://databasus.com/](https://databasus.com/)
+
+### Paperclip
+
+![Aperçu officiel — Paperclip](assets/screenshots/paperclip.webp)
+
+Source : [https://paperclip.ing/](https://paperclip.ing/)
+
+### OpenBot
+
+![Aperçu officiel — OpenBot](assets/screenshots/openbot.webp)
+
+Source : [https://open.bot/](https://open.bot/)
+
+### tirreno
+
+![Aperçu officiel — tirreno](assets/screenshots/tirreno.webp)
+
+Source : [https://www.tirreno.com/](https://www.tirreno.com/)
+
+### AliasVault
+
+![Aperçu officiel — AliasVault](assets/screenshots/aliasvault.webp)
+
+Source : [https://www.aliasvault.com/](https://www.aliasvault.com/)
 
 ## Voir aussi
 
