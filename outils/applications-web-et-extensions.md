@@ -1,6 +1,6 @@
 # Applications web et extensions
 
-Applications utilisables dans le navigateur, extensions qui renforcent la confidentialité, le confort de lecture ou la gestion des mots de passe, outils de présentation, canvas, tours guidés, bibliothèques JavaScript, flux visuels, design, tests, agents IA, et services cloud GPU à la demande.
+Applications utilisables dans le navigateur, extensions qui renforcent la confidentialité, le confort de lecture ou la gestion des mots de passe, outils de présentation, canvas, tours guidés, bibliothèques JavaScript, flux visuels, design, bibliothèques UI et ressources de design, tests, agents IA, et services cloud GPU à la demande.
 
 ## Tableau récapitulatif
 
@@ -36,6 +36,13 @@ Applications utilisables dans le navigateur, extensions qui renforcent la confid
 | [Penpot](https://penpot.app) | Application web · auto-hébergeable | MPL-2.0 | Design UI/UX et prototypage, alternative à Figma |
 | [Storybook](https://storybook.js.org) | Atelier · JavaScript, TypeScript | MIT | Développement et documentation de composants UI |
 | [Playwright](https://playwright.dev) | Framework · Chromium, Firefox, WebKit | Apache-2.0 | Tests end-to-end multi-navigateurs |
+| [HorizonX](https://horizonx.so) | Bibliothèque UI · web, Figma, MCP | Propriétaire (abonnement) | Kits UI, shaders, textures, mockups et composants prêts à télécharger |
+| [affectUI](https://www.affectui.com/) | Bibliothèque · React | MIT (éléments gratuits) ; licence Pro | Composants React pour produits IA, agents et SaaS |
+| [Arc UI](https://uiarc.dev) | Bibliothèque · React, Next.js, Vite | MIT (cœur) ; licence Arc Pro | Composants et blocs React animés, CLI shadcn et MCP |
+| [BoardUI](https://www.boardui.com/) | Design system · React, Tailwind CSS | MIT (palier gratuit) ; licence BoardUI Pro | Composants et tableaux de bord pour interfaces agentiques |
+| [Bencho](https://bencho.dev) | Bibliothèque · React | MIT (blocs gratuits) ; licence Bencho Pro | Composants React interactifs à prévisualiser et régler avant copie |
+| [Grainient](https://grainient.supply) | Ressource de design · web | Licence Grainient (usage commercial inclus) | Dégradés, textures grainées et fonds animés ou générés |
+| [Transitions.dev](https://transitions.dev) | Bibliothèque de motion · CSS, React | Licence Transitions.dev ; outillage MIT | Transitions UI prêtes à coller, avec skill pour agent de code |
 | [CyberChef](https://gchq.github.io/CyberChef) | Application web | Apache-2.0 | Encodage, décodage et analyse de données |
 | [Regex101](https://regex101.com) | Application web | Propriétaire | Test et explication d'expressions régulières |
 | [Hoppscotch](https://hoppscotch.io) | Application web | MIT | Client API dans le navigateur |
@@ -434,6 +441,111 @@ Cas d'usage clés : parcours de connexion, non-régression d'un formulaire, test
 
 La fiche et le contexte de licence figurent aussi dans [Logiciels sous licence Apache](logiciels-licence-apache.md).
 
+## Bibliothèques UI et ressources de design
+
+### HorizonX
+
+- Site officiel : [https://horizonx.so](https://horizonx.so)
+- Licence : propriétaire (abonnement) ; chaque produit HorizonX inclut une licence commerciale tant que l'abonnement est actif. Les packs open source conservent la licence de leur auteur
+- Plateforme : navigateur ; fichiers Figma ou code ; plugin Figma, application desktop, MCP pour agents de code
+
+Bibliothèque premium d'assets UI et de code. HorizonX rassemble des kits d'interface, des fichiers Figma, des modèles, des shaders animés, des textures, des mockups et des composants interactifs. On parcourt le catalogue, on règle un outil dans le navigateur, puis on télécharge le fichier `.fig` ou le code pour l'adapter au projet.
+
+Le site expose aussi un serveur MCP : un agent comme Claude Code, Cursor ou Codex peut chercher dans la bibliothèque et exporter depuis les éditeurs d'outils, de textures, de shaders et de mockups, dans les limites du plan.
+
+Usage principal : fournir rapidement des visuels, des kits et du code d'interface déjà conçus, y compris depuis un agent de code.
+
+Cas d'usage clés : fond shader animé, texture ou mockup pour une landing, kit Figma, composant interactif à exporter, recherche d'asset depuis Cursor ou Claude Code.
+
+### affectUI
+
+- Site officiel : [https://www.affectui.com/](https://www.affectui.com/)
+- Code source : [https://github.com/flohoeller/affectui](https://github.com/flohoeller/affectui)
+- Licence : MIT pour les éléments gratuits publiés dans le dépôt ; les composants, écrans et blocs Pro sont sous [licence Pro](https://www.affectui.com/terms) (achat unique)
+- Plateforme : React ; copie du fichier, CLI shadcn ou serveur MCP
+
+Bibliothèque de composants, d'écrans et de blocs React pensés pour les produits d'IA et les SaaS : exécutions d'agents, appels d'outils, validations, chat, tableaux et parcours d'application. Chaque pièce tient dans un seul fichier TSX, n'importe que React et apporte ses propres styles, avec thèmes clair et sombre.
+
+On copie le fichier, on l'ajoute avec `npx shadcn`, ou on connecte le serveur MCP pour que Claude, Cursor ou Codex cherche la pièce et l'installe. 75 éléments sont gratuits ; le reste demande une licence Pro.
+
+Usage principal : assembler l'interface d'un produit IA ou d'un SaaS à partir de composants React déjà dessinés, sans dépendre d'une autre bibliothèque UI.
+
+Cas d'usage clés : journal d'exécution d'agent, écran de chat, bloc d'approbation, tableau de bord SaaS, installation d'un composant par un agent de code.
+
+### Arc UI
+
+- Site officiel : [https://uiarc.dev](https://uiarc.dev)
+- Documentation : [https://uiarc.dev/docs/introduction](https://uiarc.dev/docs/introduction)
+- Code source : [https://github.com/kuratlielia/uiarc](https://github.com/kuratlielia/uiarc)
+- Serveur MCP : [https://uiarc.dev/api/mcp](https://uiarc.dev/api/mcp)
+- Licence : MIT pour les composants et blocs gratuits ; les pièces Pro sont sous [licence Arc Pro](https://uiarc.dev/license)
+- Plateforme : React 19 et TypeScript ; Next.js ou Vite ; CLI shadcn
+
+Bibliothèque de composants et de blocs React animés. Arc fournit 226 composants, 111 blocs et 15 écrans, en TSX et modules CSS, sans imposer Tailwind. On installe une pièce avec la CLI shadcn (`npx shadcn@latest add @uiarc/button`) ou on copie la source dans le projet.
+
+Arc n'est pas un remplacement de shadcn/ui : les deux peuvent cohabiter. Le cœur gratuit compte 124 composants et 15 blocs. Un serveur MCP, un index `llms.txt` et une page Markdown par pièce permettent à Claude Code, Cursor ou Codex de chercher, lire et installer le bon composant.
+
+Usage principal : ajouter des composants et des blocs d'application animés dans un projet React ou Next.js, à la main ou via un agent.
+
+Cas d'usage clés : bouton ou dialogue accessible, bloc de connexion ou de facturation, écran de tableau de bord, installation MCP depuis Cursor.
+
+### BoardUI
+
+- Site officiel : [https://www.boardui.com/](https://www.boardui.com/)
+- Documentation : [https://www.boardui.com/docs/introduction](https://www.boardui.com/docs/introduction)
+- Code source : [https://github.com/BoardUI/boardui](https://github.com/BoardUI/boardui)
+- Licence : MIT pour le palier gratuit publié sur GitHub ; les composants, blocs et modèles Pro sont sous [licence BoardUI](https://www.boardui.com/license)
+- Plateforme : React 19, Tailwind CSS v4, TypeScript ; React Aria et TanStack Table selon le composant
+
+Design system React et Tailwind CSS pour les interfaces agentiques et les tableaux de bord riches en données. BoardUI compte 105 composants, dont 19 cartes de graphiques, plus 21 modèles Pro et plus de 400 jetons de design, conçus dans Figma. Ce n'est pas un paquet runtime : la CLI copie la source dans le projet, que l'on peut modifier.
+
+Le palier gratuit, y compris un starter de chat, est sur GitHub sous MIT. Un serveur MCP permet à un agent de parcourir les composants, de préparer le projet et d'écrire les fichiers. Pro débloque le reste avec une clé de licence.
+
+Usage principal : construire un tableau de bord ou une interface d'agent avec des composants React cohérents, des graphiques et des modèles prêts à adapter.
+
+Cas d'usage clés : tableau de bord santé ou finance, chat agentique, carte de graphique, table de données filtrable, installation par MCP.
+
+### Bencho
+
+- Site officiel : [https://bencho.dev](https://bencho.dev)
+- Code source : [https://github.com/cabralorenzo/bencho](https://github.com/cabralorenzo/bencho)
+- Licence : MIT pour les blocs gratuits ; les blocs et sons Pro sont sous [licence Bencho Pro](https://bencho.dev/licence)
+- Plateforme : React, TypeScript ; aperçu dans le navigateur
+
+Bibliothèque de composants React interactifs et de micro-interactions. Chaque bloc est vivant : on le manipule, on règle ses contrôles, puis on copie la source dans un projet React. Bencho est construit avec React, TypeScript et Motion (Framer Motion).
+
+Le dépôt public contient les blocs gratuits, installables aussi via le registre shadcn. Pro ouvre plus de 210 blocs, des sons d'interface, un MCP pour Claude, Cursor ou Codex, et un skill pour l'agent.
+
+Usage principal : choisir une micro-interaction, la régler en direct, puis coller le code React dans le produit.
+
+Cas d'usage clés : bouton like animé, comparateur d'images, pad de signature, toast empilé, copie d'un bloc après réglage.
+
+### Grainient
+
+- Site officiel : [https://grainient.supply](https://grainient.supply)
+- Licence : [licence Grainient](https://grainient.supply/license-agreement) ; usage personnel et commercial, modification autorisée ; revente ou redistribution des assets interdite. Des fonds gratuits existent ; le catalogue complet demande un plan payant
+- Plateforme : navigateur ; téléchargement d'images et d'animations 4K à 12K
+
+Bibliothèque de plus de 1 000 dégradés, dégradés animés, textures grainées et fonds générés pour le web et le design d'interface. Grainient propose aussi un outil de shader pour composer un dégradé en temps réel. Les fichiers servent de fond de landing, de hero, de mockup ou de présentation.
+
+Usage principal : poser un fond visuel soigné (dégradé lisse, grain, animation ou image générée) sans le dessiner de zéro.
+
+Cas d'usage clés : hero de landing, fond de carte UI, texture grainée, dégradé animé, mockup de présentation.
+
+### Transitions.dev
+
+- Site officiel : [https://transitions.dev](https://transitions.dev)
+- Skill : [https://transitions.dev/skill](https://transitions.dev/skill)
+- Code source : [https://github.com/Jakubantalik/transitions.dev](https://github.com/Jakubantalik/transitions.dev)
+- Licence : [licence Transitions.dev](https://transitions.dev/LICENSE) pour les transitions et les skills (usage personnel et commercial, redistribution de la bibliothèque interdite) ; l'outillage (CLI, Motion Agent) est sous MIT. 51 transitions sont gratuites ; 15 pièces Pro demandent un plan
+- Plateforme : CSS, React et TypeScript ; skill pour Claude Code, Cursor, Codex et d'autres agents
+
+Collection de transitions d'interface pour applications web : ouverture de modal, toast, menu, onglets, compteur, skeleton, etc. Chaque pièce est un extrait CSS, avec variante React, à copier-coller ou à ajouter avec `npx transitions-dev add`. Un skill enseigne à l'agent de code quelles transitions utiliser et comment les appliquer. Un Motion Agent peut aussi noter le motion d'un dépôt et proposer des correctifs.
+
+Usage principal : ajouter des transitions UI cohérentes dans une application, à la main ou en demandant à un agent de code de les poser.
+
+Cas d'usage clés : ouverture de modal, toast, menu déroulant, transition d'onglets, skill d'agent pour uniformiser le motion.
+
 ## Données, regex et API
 
 ### CyberChef
@@ -675,5 +787,47 @@ Source : [https://paperclip.ing/](https://paperclip.ing/)
 ![Aperçu officiel — Rakazo](assets/screenshots/rakazo.webp)
 
 Source : [https://rakazo.com/](https://rakazo.com/)
+
+### HorizonX
+
+![Aperçu officiel — HorizonX](assets/screenshots/horizonx.webp)
+
+Source : [https://horizonx.so](https://horizonx.so)
+
+### affectUI
+
+![Aperçu officiel — affectUI](assets/screenshots/affectui.webp)
+
+Source : [https://www.affectui.com/](https://www.affectui.com/)
+
+### Arc UI
+
+![Aperçu officiel — Arc UI](assets/screenshots/arc-ui.webp)
+
+Source : [https://uiarc.dev](https://uiarc.dev)
+
+### BoardUI
+
+![Aperçu officiel — BoardUI](assets/screenshots/boardui.webp)
+
+Source : [https://www.boardui.com/](https://www.boardui.com/)
+
+### Bencho
+
+![Aperçu officiel — Bencho](assets/screenshots/bencho.webp)
+
+Source : [https://bencho.dev](https://bencho.dev)
+
+### Grainient
+
+![Aperçu officiel — Grainient](assets/screenshots/grainient.webp)
+
+Source : [https://grainient.supply](https://grainient.supply)
+
+### Transitions.dev
+
+![Aperçu officiel — Transitions.dev](assets/screenshots/transitions-dev.webp)
+
+Source : [https://transitions.dev](https://transitions.dev)
 
 [← Retour à l'index Outils](./README.md)
