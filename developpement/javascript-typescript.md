@@ -161,4 +161,8 @@ npm outdated
 - Mélanger CommonJS (`require`) et ESM (`import`) sans configuration claire.
 - Croire que TypeScript vérifie les types à l'exécution : la validation runtime reste nécessaire.
 
+## Voir aussi
+
+- [Applications web, bibliothèques UI et composants](../outils/applications-web-et-extensions.md)
+
 [← Retour à l'index Développement](./README.md)
