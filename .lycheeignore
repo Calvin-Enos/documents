@@ -1,0 +1,16 @@
+# Adresses locales ou exemples dans les guides
+^http://localhost
+^https://localhost
+^http://127\.0\.0\.1
+^https://127\.0\.0\.1
+^https://example\.com
+^http://example\.com
+^https://example\.org
+^http://example\.org
+
+# Hôtes souvent injoignables depuis les runners, ou réservés à la documentation
+^https://.*\.example\.com
+^https://.*\.local
+
+# X / Twitter bloque souvent les bots HTTP simples
+^https://(www\.)?(x|twitter)\.com
