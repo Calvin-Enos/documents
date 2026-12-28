@@ -29,7 +29,7 @@ Les thèmes suivants restent présents dans la vision du dépôt et s'appuient s
 | Domaine | Dossier | Contenu principal |
 | --- | --- | --- |
 | 🐧 Linux & Systèmes | [linux/](linux/README.md) | Commandes, permissions, Bash, systemd, sécurisation |
-| 🌿 Git & GitHub | [git/](git/README.md) | Commandes, branches, conflits, GitHub |
+| 🌿 Git & GitHub | [git/](git/README.md) | Commandes, clone partiel, branches, conflits, GitHub |
 | 💻 Développement | [developpement/](developpement/README.md) | Qualité de code, API REST, Python, JS/TS |
 | ☁️ Cloud Computing | [cloud/](cloud/README.md) | Fondamentaux, AWS/Azure/GCP, IAM, déploiement |
 | 🤖 Intelligence Artificielle | [intelligence-artificielle/](intelligence-artificielle/README.md) | IA/ML, prompts, RAG, outils |

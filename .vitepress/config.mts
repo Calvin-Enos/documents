@@ -186,6 +186,7 @@ export default defineConfig({
             items: [
               { text: 'Vue d’ensemble', link: '/git/' },
               { text: 'Commandes essentielles', link: '/git/commandes-essentielles' },
+              { text: 'Clone partiel (sparse-checkout)', link: '/git/sparse-checkout' },
               { text: 'Branches et workflows', link: '/git/branches-workflows' },
               { text: 'Résolution de conflits', link: '/git/resolution-conflits' },
               { text: 'Bonnes pratiques GitHub', link: '/git/bonnes-pratiques-github' },

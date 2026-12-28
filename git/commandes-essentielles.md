@@ -23,6 +23,8 @@ git clone git@github.com:Calvin-Enos/documents.git
 git clone https://github.com/Calvin-Enos/documents.git
 ```
 
+Pour un dépôt volumineux dont vous n'avez besoin que de certains dossiers, utilisez un [clone partiel avec sparse-checkout](sparse-checkout.md).
+
 ## Cycle quotidien
 
 ```bash
