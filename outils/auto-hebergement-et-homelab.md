@@ -1,6 +1,6 @@
 # Auto-hébergement et homelab
 
-Applications et outils à faire tourner sur son propre serveur, un NAS ou un lab : documents, wiki, photos, médias, PDF, design, automatisation, backends, sauvegardes, agents IA, caméras, e-mail et déploiement de conteneurs.
+Applications et outils à faire tourner sur son propre serveur, un NAS ou un lab : documents, wiki, photos, médias, finances, PDF, design, automatisation, backends, sauvegardes, agents IA, caméras, e-mail et déploiement de conteneurs.
 
 Les données restent sur l'infrastructure que vous administrez. Vérifiez les sauvegardes, les mises à jour et l'exposition réseau avant d'ouvrir un service hors du réseau local.
 
@@ -13,6 +13,7 @@ Les données restent sur l'infrastructure que vous administrez. Vérifiez les sa
 | [Immich](https://immich.app) | Auto-hébergé · serveur et mobile | AGPL-3.0 | Photos et vidéos, alternative à Google Photos |
 | [Jellyfin](https://jellyfin.org) | Auto-hébergé · serveur multimédia | GPL-2.0 | Films, séries, musique et TV depuis votre serveur |
 | [Wallos](https://wallosapp.com) | Application web auto-hébergée | GPL-3.0 | Suivi des abonnements et dépenses récurrentes |
+| [Sure](https://sure.am) | Auto-hébergé · Docker, web, desktop et mobile | AGPL-3.0 | Finances personnelles : patrimoine, cashflow et dépenses |
 | [Stirling PDF](https://www.stirlingpdf.com) | Auto-hébergé et desktop | MIT (cœur open source) | Suite d'outils PDF sur votre infrastructure |
 | [Penpot](https://penpot.app) | Application web auto-hébergée | MPL-2.0 | Design UI/UX et prototypage, alternative à Figma |
 | [n8n](https://n8n.io) | Auto-hébergé · workflows et agents IA | Sustainable Use License (fair-code) | Automatisation visuelle de workflows |
@@ -31,7 +32,7 @@ Les données restent sur l'infrastructure que vous administrez. Vérifiez les sa
 | [Kamal](https://kamal-deploy.org) | CLI · déploiement SSH | MIT | Déploiement Docker sans interruption |
 | [Komodo](https://komo.do) | Plateforme auto-hébergée | GPL-3.0 | Build, déploiement et gestion multi-serveurs |
 
-## Documents, photos et médias
+## Documents, photos, médias et finances
 
 ### Papra
 
@@ -99,6 +100,25 @@ Application web auto-hébergée de suivi des abonnements, dépenses récurrentes
 Wallos liste les paiements récurrents, les classe par catégorie, convertit les devises et envoie des rappels avant l'échéance. Les données financières restent sur votre serveur.
 
 Cas d'usage clés : voir le coût mensuel des abonnements, être alerté avant un renouvellement, suivre un budget personnel.
+
+Voir aussi [Sure](#sure) pour le suivi du patrimoine net, du cashflow et des dépenses.
+
+### Sure
+
+- Site officiel : [https://sure.am](https://sure.am)
+- Code source : [https://github.com/we-promise/sure](https://github.com/we-promise/sure)
+- Licence : AGPL-3.0
+- Plateforme : serveur auto-hébergé (Docker Compose), application web, client desktop macOS, applications mobiles et agents IA
+
+Application open source de gestion des finances personnelles, fork communautaire de Maybe Finance, écrite en Ruby on Rails. Sure centralise comptes, transactions, budgets, patrimoine net, cashflow et dépenses. L'instance se déploie surtout avec Docker Compose ; les données financières restent sur le serveur que vous administrez.
+
+Le client web couvre l'usage quotidien. Une application desktop macOS enveloppe la même interface, des clients mobiles donnent un accès téléphone, et un assistant intégré plus un point d'accès MCP permettent d'interroger les données avec l'IA. Sure est le fork communautaire maintenu après l'arrêt de Maybe Finance.
+
+Usage principal : suivre son patrimoine net, son cashflow et ses dépenses sur une instance auto-hébergée.
+
+Cas d'usage clés : vue d'ensemble du patrimoine, suivi des dépenses par catégorie, budget mensuel, import ou saisie de comptes, question à l'assistant sur l'épargne ou les coûts.
+
+Voir aussi [Wallos](#wallos) pour le suivi des abonnements et dépenses récurrentes.
 
 ### Stirling PDF
 
@@ -400,6 +420,12 @@ Source : [https://www.tirreno.com/](https://www.tirreno.com/)
 ![Aperçu officiel — AliasVault](assets/screenshots/aliasvault.webp)
 
 Source : [https://www.aliasvault.com/](https://www.aliasvault.com/)
+
+### Sure
+
+![Aperçu officiel — Sure](assets/screenshots/sure.webp)
+
+Source : [dépôt GitHub we-promise/sure](https://github.com/we-promise/sure)
 
 ## Voir aussi
 
